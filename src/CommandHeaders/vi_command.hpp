@@ -1,12 +1,12 @@
 // QuickCalc.hpp
 // Quick calculator for balanced electrical quantities: give it whatever you
 // know (voltage, current, power, impedance, pf) and it computes everything it
-// can. Needs Structs.hpp and ParamsPrinter.hpp.
+// can. Needs Structs.hpp and cliout.hpp.
 //
 //   parseToken(p, "33kV");  parseToken(p, "250kVA");
 //   quickcalc::Report rep = quickcalc::solve(p);
-//   print::Style st;
-//   quickcalc::makeGrid(p, st).print(std::cout);
+//   cliout::header(quickcalc::tableTitle(p));
+//   quickcalc::makeTable(p).print();   // human, --json or --terse per cliout::config()
 //
 // Relations used (k = sqrt(3) for 3 phase, 1 for 1 phase):
 //   S = k V I        Z = V / (k I) = V^2 / S        S = k^2 I^2 Z
@@ -23,7 +23,7 @@
 // reported in Report::conflicts (the given value is kept).
 #pragma once
 
-#include "ParamsPrinter.hpp"
+#include "cliout.hpp"
 #include "Structs.hpp"
 #include "base_command.hpp"
 
@@ -71,9 +71,26 @@ namespace quickcalc {
         return s.substr(a, b - a);
     }
 
+    // Unit glyphs for human output; machine output always uses the ASCII set.
+    struct UnitSymbols {
+        std::string ohm, deg;
+        static UnitSymbols unicode() { return {"\xCE\xA9", "\xC2\xB0"}; }   // U+03A9, U+00B0
+        static UnitSymbols ascii()   { return {"ohm", "deg"}; }
+        static UnitSymbols current() { return cliout::config().unicode ? unicode() : ascii(); }
+    };
+
+    // Full precision for --json / --terse.
+    inline std::string machineNum(double v)
+    {
+        if (!std::isfinite(v)) return "";
+        char buf[64];
+        std::snprintf(buf, sizeof buf, "%.10g", v);
+        return buf;
+    }
+
     struct Scale { double f; std::string sym; double min; };   // used when |v| >= min
 
-    inline std::vector<Scale> scales(Dim d, const print::Symbols& y)
+    inline std::vector<Scale> scales(Dim d, const UnitSymbols& y)
     {
         auto S = [](double f, const std::string& sym, double min = -1.0) {
             return Scale{f, sym, min < 0 ? f : min};
@@ -93,7 +110,7 @@ namespace quickcalc {
     }
 
     // Value in the engineering unit that suits its size.
-    inline std::pair<double, std::string> scaled(Dim d, double v, const print::Symbols& y)
+    inline std::pair<double, std::string> scaled(Dim d, double v, const UnitSymbols& y)
     {
         const std::vector<Scale> t = scales(d, y);
         const Scale* pick = &t.front();
@@ -345,7 +362,7 @@ namespace quickcalc {
                 bool plain;
                 const Dim d = dimOf(n, plain);
                 if (plain) return fmtSig(v, 4);
-                const auto s = scaled(d, v, print::Symbols::ascii());
+                const auto s = scaled(d, v, UnitSymbols::ascii());
                 return fmtSig(s.first, 5) + " " + s.second;
             }
 
@@ -593,33 +610,36 @@ namespace quickcalc {
         }
     }
 
+    inline std::string tableTitle(const ElectricalParams& p)
+    {
+        return p.phases == 1 ? "Electrical parameters (1 phase)"
+                             : "Electrical parameters (3 phase, voltage is line-to-line)";
+    }
+
     // One row per known quantity: Quantity, Value, Unit, Source.
     // Human: engineering units, `digits` significant digits.
     // Terse/Json: stable keys, SI base units, full precision.
-    inline print::Grid makeGrid(const ElectricalParams& p, const print::Style& st, int digits = 5)
+    // The format comes from cliout::config().format; print the title with
+    // cliout::header(tableTitle(p)) first (it is suppressed for machine formats).
+    inline cliout::Table makeTable(const ElectricalParams& p, int digits = 5)
     {
         using namespace detail;
-        const bool human = st.format == print::Format::Human;
-        const print::Symbols& y = st.symbols();
+        const bool human = cliout::config().format == cliout::Format::Human;
+        const UnitSymbols y = human ? UnitSymbols::current() : UnitSymbols::ascii();
 
-        print::Grid g(st, {print::Column{"Quantity", print::Align::Left, "quantity"},
-                           print::Column{"Value", print::Align::Right, "value", true},
-                           print::Column{"Unit", print::Align::Left, "unit"},
-                           print::Column{"Source", print::Align::Left, "source"}});
-        g.title(p.phases == 1 ? "Electrical parameters (1 phase)"
-                              : "Electrical parameters (3 phase, voltage is line-to-line)");
+        cliout::Table g;
+        g.col("Quantity").col("Value", cliout::Align::Right, 0, true).col("Unit").col("Source");
 
         auto plain = [&](const char* label, const char* key, double v, const std::string& unit, Source s) {
-            g.addRow({human ? label : key,
-                      human ? fmtSig(v, digits) : print::detail::machineNum(v), unit, sourceName(s)});
+            g.row({human ? label : key, human ? fmtSig(v, digits) : machineNum(v), unit, sourceName(s)});
         };
         auto add = [&](const char* label, const char* key, Dim d, const Quantity& q) {
             if (!q.known()) return;
             if (human) {
                 const auto s = scaled(d, q.value, y);
-                g.addRow({label, fmtSig(s.first, digits), s.second, sourceName(q.source)});
+                g.row({label, fmtSig(s.first, digits), s.second, sourceName(q.source)});
             } else {
-                g.addRow({key, print::detail::machineNum(q.value), baseUnit(d), sourceName(q.source)});
+                g.row({key, machineNum(q.value), baseUnit(d), sourceName(q.source)});
             }
         };
 

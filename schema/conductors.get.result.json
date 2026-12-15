@@ -1,0 +1,240 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ConductorsGetResult",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "conductor",
+    "warnings"
+  ],
+  "properties": {
+    "conductor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "codename",
+        "stranding",
+        "overallDiameterMm",
+        "areaMm2",
+        "massKgPerKm",
+        "acResistance50HzOhmPerKm",
+        "reactance50HzOhmPerKm",
+        "breakingLoadKn",
+        "modulusGpa",
+        "expansionPerMillionPerDegC",
+        "dcResistance20COhmPerKm",
+        "dcResistance75COhmPerKm",
+        "radiusM",
+        "gmrM",
+        "rating"
+      ],
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "string"
+        },
+        "codename": {
+          "type": "string"
+        },
+        "stranding": {
+          "type": "string"
+        },
+        "overallDiameterMm": {
+          "type": "number"
+        },
+        "areaMm2": {
+          "type": "number"
+        },
+        "massKgPerKm": {
+          "type": "number"
+        },
+        "acResistance50HzOhmPerKm": {
+          "type": "number"
+        },
+        "reactance50HzOhmPerKm": {
+          "type": "number"
+        },
+        "breakingLoadKn": {
+          "type": "number"
+        },
+        "modulusGpa": {
+          "type": "number"
+        },
+        "expansionPerMillionPerDegC": {
+          "type": "number"
+        },
+        "dcResistance20COhmPerKm": {
+          "type": "number"
+        },
+        "dcResistance75COhmPerKm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "radiusM": {
+          "type": "number"
+        },
+        "gmrM": {
+          "type": "number"
+        },
+        "rating": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "rural",
+            "industrial"
+          ],
+          "properties": {
+            "rural": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "winter",
+                "summer"
+              ],
+              "properties": {
+                "winter": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "still",
+                    "wind1ms",
+                    "wind2ms"
+                  ],
+                  "properties": {
+                    "still": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "wind1ms": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "wind2ms": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    }
+                  }
+                },
+                "summer": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "still",
+                    "wind1ms",
+                    "wind2ms"
+                  ],
+                  "properties": {
+                    "still": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "wind1ms": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "wind2ms": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "industrial": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "winter",
+                "summer"
+              ],
+              "properties": {
+                "winter": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "still",
+                    "wind1ms",
+                    "wind2ms"
+                  ],
+                  "properties": {
+                    "still": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "wind1ms": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "wind2ms": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    }
+                  }
+                },
+                "summer": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "still",
+                    "wind1ms",
+                    "wind2ms"
+                  ],
+                  "properties": {
+                    "still": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "wind1ms": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    },
+                    "wind2ms": {
+                      "type": [
+                        "number",
+                        "null"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

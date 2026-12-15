@@ -1,0 +1,420 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "Stage5-walkthrough.md",
+			"file_size": 88023,
+			"file_write_time": 134411652575577148,
+			"settings":
+			{
+				"buffer_size": 88017,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "/C/Users/KurejsepiD/Downloads/cliout.hpp",
+			"file_size": 38005,
+			"file_write_time": 134384145653036521,
+			"settings":
+			{
+				"buffer_size": 37973,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+			]
+		},
+		{
+			"file": "/C/Users/KurejsepiD/OneDrive - AECOM/Documents/50 Log/53 Daily Notes/2026.12.10.md",
+			"file_size": 0,
+			"file_write_time": 134413364108132613,
+			"settings":
+			{
+				"buffer_size": 0,
+				"line_ending": "Windows"
+			}
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"color",
+				"UI: Select Color Scheme"
+			],
+			[
+				"settings",
+				"Preferences: Settings"
+			],
+			[
+				"insta",
+				"Package Control: Install Package"
+			],
+			[
+				"install",
+				"Package Control: Install Package"
+			],
+			[
+				"packa",
+				"Install Package Control"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/src",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/src/Inputs"
+	],
+	"file_history":
+	[
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/src/Core/psc.cpp",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/CMakeLists.txt",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/ui/tools/lint/eslint.config.js",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/ui/tools/generateTypes.ts",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/ui/src/renderer/core/coreErrorText.ts",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/ui/src/renderer/state/jobStore.ts",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/ui/eslint.config.mjs",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/ui/package.json",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/tests/rpc_smoke_test.py",
+		"/C/Users/KurejsepiD/AppData/Local/Temp/376827e9-afc2-45b8-a007-54e4c70744c5_PS-UI-stage7.zip.PS-UI-stage7.zip/PS/UI/README.md",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/50 Log/53 Daily Notes/2026.10.13.md",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/50 Log/53 Daily Notes/2026.10.12.md",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/50 Log/57 Notes On/57.05 TechEx Practice Lead/The Battery Age/The Battery Age.md",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/50 Log/53 Daily Notes/2026.10.08.md",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/50 Log/53 Daily Notes/2026.10.07.md",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/50 Log/53 Daily Notes/2026.01.19.md",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/34 Computations/35.03 Analysis/grid_storage_wa/fetch_merra2.py",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/34 Computations/35.03 Analysis/grid_storage_wa/levers.py",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/README.md",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/src/Commands/vi_command.cpp",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/src/Command Headers/vi_command.hpp",
+		"/C/Users/KurejsepiD/OneDrive - AECOM/Documents/30 Engineering/31 Source/PS/src/Core/ps.cpp"
+	],
+	"find":
+	{
+		"height": 27.0
+	},
+	"find_in_files":
+	{
+		"height": 98.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"conductor"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "Stage5-walkthrough.md",
+					"semi_transient": true,
+					"settings":
+					{
+						"buffer_size": 88017,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								4480,
+								4480
+							]
+						],
+						"settings":
+						{
+							"lsp_uri": "file:///C:/Users/KurejsepiD/OneDrive%20-%20AECOM/Documents/30%20Engineering/31%20Source/PS/Stage5-walkthrough.md",
+							"syntax": "Packages/Markdown/Markdown.sublime-syntax",
+							"tab_size": 2,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 1734.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "/C/Users/KurejsepiD/Downloads/cliout.hpp",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 37973,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								22259,
+								22259
+							]
+						],
+						"settings":
+						{
+							"auto_complete_triggers":
+							[
+								{
+									"characters": "<",
+									"selector": "text.html, text.xml"
+								},
+								{
+									"rhs_empty": true,
+									"selector": "punctuation.accessor"
+								},
+								{
+									"characters": "\\",
+									"selector": "text.tex.latex"
+								},
+								{
+									"characters": ".<>:\"/*",
+									"selector": "punctuation.accessor | (meta.preprocessor.include string - punctuation.definition.string.end)",
+									"server": "LSP-clangd"
+								}
+							],
+							"lsp_active": true,
+							"lsp_uri": "file:///C:/Users/KurejsepiD/Downloads/cliout.hpp",
+							"show_definitions": false,
+							"syntax": "Packages/C++/C++.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 4050.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "/C/Users/KurejsepiD/OneDrive - AECOM/Documents/50 Log/53 Daily Notes/2026.12.10.md",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 0,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"lsp_uri": "file:///C:/Users/KurejsepiD/OneDrive%20-%20AECOM/Documents/50%20Log/53%20Daily%20Notes/2026.12.10.md",
+							"syntax": "Packages/Markdown/Markdown.sublime-syntax"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"stack_multiselect": false,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 27.0
+	},
+	"input":
+	{
+		"height": 39.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.LSP Log Panel":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.diagnostics":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.mdpopups":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "psc.sublime-project",
+	"replace":
+	{
+		"height": 50.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"batt",
+				"57 Notes On\\57.05 TechEx Practice Lead\\The Battery Age\\The Battery Age.md"
+			],
+			[
+				"merr",
+				"fetch_merra2.py"
+			],
+			[
+				"vi",
+				"src\\Commands\\vi_command.cpp"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 499.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"",
+				"C:\\Users\\KurejsepiD\\OneDrive - AECOM\\Documents\\50 Log\\Log.sublime-project"
+			],
+			[
+				"log",
+				"C:\\Users\\KurejsepiD\\OneDrive - AECOM\\Documents\\50 Log\\Log.sublime-project"
+			],
+			[
+				"grid",
+				"C:\\Users\\KurejsepiD\\OneDrive - AECOM\\Documents\\30 Engineering\\34 Computations\\35.03 Analysis\\grid_storage_wa\\grid_storage.sublime-project"
+			],
+			[
+				"Log",
+				"C:\\Users\\KurejsepiD\\OneDrive - AECOM\\Documents\\50 Log\\Log.sublime-project"
+			]
+		],
+		"width": 378.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+		"lsp_show_inlay_hints": false
+	},
+	"show_minimap": false,
+	"show_open_files": true,
+	"show_tabs": true,
+	"side_bar_visible": false,
+	"side_bar_width": 256.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

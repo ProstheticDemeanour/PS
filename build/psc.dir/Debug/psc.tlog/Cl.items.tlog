@@ -1,3 +1,10 @@
 C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Core\psc.cpp;C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\build\psc.dir\Debug\psc.obj
 C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Core\command_registry.cpp;C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\build\psc.dir\Debug\command_registry.obj
 C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Commands\vi_command.cpp;C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\build\psc.dir\Debug\vi_command.obj
+C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Commands\transmission_command.cpp;C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\build\psc.dir\Debug\transmission_command.obj
+C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Commands\rpc_command.cpp;C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\build\psc.dir\Debug\rpc_command.obj
+C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Commands\cable_command.cpp;C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\build\psc.dir\Debug\cable_command.obj
+C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Core\line_service.cpp;C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\build\psc.dir\Debug\line_service.obj
+C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Core\rpc_frame.cpp;C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\build\psc.dir\Debug\rpc_frame.obj
+C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Core\rpc_server.cpp;C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\build\psc.dir\Debug\rpc_server.obj
+C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Core\rpc_methods.cpp;C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\build\psc.dir\Debug\rpc_methods.obj

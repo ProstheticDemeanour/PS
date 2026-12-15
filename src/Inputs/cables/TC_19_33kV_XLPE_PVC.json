@@ -1,0 +1,715 @@
+{
+  "meta": {
+    "manufacturer": "Nexans Olex",
+    "catalogue": "OLC12641",
+    "standard": "AS/NZS 1429.1",
+    "construction": "Three Core Ind. Screened & PVC Sheathed",
+    "voltage_rating": "19/33kV",
+    "insulation": "XLPE",
+    "temperature_rating_C": 90,
+    "fault_level": "up to 10kA",
+    "notes": "Current ratings per IEC 60287. Standard conditions: 90\u00b0C conductor, 40\u00b0C air, 25\u00b0C soil, rho=1.2 K.m/W, 0.8m burial. Screens solidly bonded both ends."
+  },
+  "cables": [
+    {
+      "conductor_material": "copper",
+      "size_mm2": 50,
+      "product_code": "XNHP19AA003",
+      "overall_diameter_mm": 69.4,
+      "max_dc_resistance_20C": 0.387,
+      "ac_resistance_trefoil_touching": 0.494,
+      "ac_resistance_flat_touching": 0.494,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.147,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 18000,
+      "capacitance_uF_per_km": 0.133,
+      "charging_current_per_phase": 0.796,
+      "dielectric_loss_per_phase": 60.5,
+      "max_dielectric_stress_kV_per_mm": 4.05,
+      "screen_dc_resistance_20C": 0.366,
+      "zero_sequence_resistance_20C": 1.49,
+      "zero_sequence_reactance_50hz": 0.0988,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 204,
+          "trefoil_bonded": 217
+        },
+        "in_ground": {
+          "trefoil_solid": 156,
+          "trefoil_bonded": 205
+        },
+        "fault_current_1s_kA": {
+          "conductor": 7.15,
+          "screen": 7.32
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 70,
+      "product_code": "XNHP20AA003",
+      "overall_diameter_mm": 73.0,
+      "max_dc_resistance_20C": 0.268,
+      "ac_resistance_trefoil_touching": 0.342,
+      "ac_resistance_flat_touching": 0.342,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.139,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 16000,
+      "capacitance_uF_per_km": 0.148,
+      "charging_current_per_phase": 0.883,
+      "dielectric_loss_per_phase": 67.1,
+      "max_dielectric_stress_kV_per_mm": 3.82,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 1.06,
+      "zero_sequence_reactance_50hz": 0.0909,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 252,
+          "trefoil_bonded": 269
+        },
+        "in_ground": {
+          "trefoil_solid": 198,
+          "trefoil_bonded": 250
+        },
+        "fault_current_1s_kA": {
+          "conductor": 10.0,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 95,
+      "product_code": "XNHP22AA003",
+      "overall_diameter_mm": 77.3,
+      "max_dc_resistance_20C": 0.193,
+      "ac_resistance_trefoil_touching": 0.247,
+      "ac_resistance_flat_touching": 0.247,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.128,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 15000,
+      "capacitance_uF_per_km": 0.165,
+      "charging_current_per_phase": 0.984,
+      "dielectric_loss_per_phase": 74.8,
+      "max_dielectric_stress_kV_per_mm": 3.61,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 0.989,
+      "zero_sequence_reactance_50hz": 0.0807,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 306,
+          "trefoil_bonded": 328
+        },
+        "in_ground": {
+          "trefoil_solid": 238,
+          "trefoil_bonded": 299
+        },
+        "fault_current_1s_kA": {
+          "conductor": 13.6,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 120,
+      "product_code": "XNHP23AA003",
+      "overall_diameter_mm": 81.1,
+      "max_dc_resistance_20C": 0.153,
+      "ac_resistance_trefoil_touching": 0.196,
+      "ac_resistance_flat_touching": 0.196,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.123,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 14000,
+      "capacitance_uF_per_km": 0.179,
+      "charging_current_per_phase": 1.07,
+      "dielectric_loss_per_phase": 81.1,
+      "max_dielectric_stress_kV_per_mm": 3.48,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 0.949,
+      "zero_sequence_reactance_50hz": 0.0757,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 352,
+          "trefoil_bonded": 377
+        },
+        "in_ground": {
+          "trefoil_solid": 271,
+          "trefoil_bonded": 341
+        },
+        "fault_current_1s_kA": {
+          "conductor": 17.1,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 150,
+      "product_code": "XNHP24AA003",
+      "overall_diameter_mm": 84.8,
+      "max_dc_resistance_20C": 0.124,
+      "ac_resistance_trefoil_touching": 0.159,
+      "ac_resistance_flat_touching": 0.159,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.12,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 13000,
+      "capacitance_uF_per_km": 0.191,
+      "charging_current_per_phase": 1.14,
+      "dielectric_loss_per_phase": 86.8,
+      "max_dielectric_stress_kV_per_mm": 3.38,
+      "screen_dc_resistance_20C": 0.266,
+      "zero_sequence_resistance_20C": 0.922,
+      "zero_sequence_reactance_50hz": 0.0722,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 397,
+          "trefoil_bonded": 427
+        },
+        "in_ground": {
+          "trefoil_solid": 304,
+          "trefoil_bonded": 381
+        },
+        "fault_current_1s_kA": {
+          "conductor": 21.4,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 185,
+      "product_code": "XNHP25AA003",
+      "overall_diameter_mm": 88.4,
+      "max_dc_resistance_20C": 0.0991,
+      "ac_resistance_trefoil_touching": 0.128,
+      "ac_resistance_flat_touching": 0.128,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.116,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 12000,
+      "capacitance_uF_per_km": 0.205,
+      "charging_current_per_phase": 1.23,
+      "dielectric_loss_per_phase": 93.2,
+      "max_dielectric_stress_kV_per_mm": 3.29,
+      "screen_dc_resistance_20C": 0.266,
+      "zero_sequence_resistance_20C": 0.897,
+      "zero_sequence_reactance_50hz": 0.0685,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 454,
+          "trefoil_bonded": 488
+        },
+        "in_ground": {
+          "trefoil_solid": 345,
+          "trefoil_bonded": 431
+        },
+        "fault_current_1s_kA": {
+          "conductor": 26.4,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 240,
+      "product_code": "XNHP26AA003",
+      "overall_diameter_mm": 94.1,
+      "max_dc_resistance_20C": 0.0754,
+      "ac_resistance_trefoil_touching": 0.0978,
+      "ac_resistance_flat_touching": 0.0978,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.111,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 11000,
+      "capacitance_uF_per_km": 0.227,
+      "charging_current_per_phase": 1.35,
+      "dielectric_loss_per_phase": 103,
+      "max_dielectric_stress_kV_per_mm": 3.17,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 0.872,
+      "zero_sequence_reactance_50hz": 0.0637,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 533,
+          "trefoil_bonded": 575
+        },
+        "in_ground": {
+          "trefoil_solid": 402,
+          "trefoil_bonded": 499
+        },
+        "fault_current_1s_kA": {
+          "conductor": 34.3,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 300,
+      "product_code": "XNHP27AA003",
+      "overall_diameter_mm": 99.4,
+      "max_dc_resistance_20C": 0.0601,
+      "ac_resistance_trefoil_touching": 0.0788,
+      "ac_resistance_flat_touching": 0.0788,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.107,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 9800,
+      "capacitance_uF_per_km": 0.247,
+      "charging_current_per_phase": 1.48,
+      "dielectric_loss_per_phase": 112,
+      "max_dielectric_stress_kV_per_mm": 3.09,
+      "screen_dc_resistance_20C": 0.266,
+      "zero_sequence_resistance_20C": 0.858,
+      "zero_sequence_reactance_50hz": 0.0605,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 609,
+          "trefoil_bonded": 658
+        },
+        "in_ground": {
+          "trefoil_solid": 456,
+          "trefoil_bonded": 563
+        },
+        "fault_current_1s_kA": {
+          "conductor": 42.9,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 400,
+      "product_code": "XNHP28AA003",
+      "overall_diameter_mm": 106.2,
+      "max_dc_resistance_20C": 0.047,
+      "ac_resistance_trefoil_touching": 0.0628,
+      "ac_resistance_flat_touching": 0.0628,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.102,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 8900,
+      "capacitance_uF_per_km": 0.272,
+      "charging_current_per_phase": 1.62,
+      "dielectric_loss_per_phase": 123,
+      "max_dielectric_stress_kV_per_mm": 3.0,
+      "screen_dc_resistance_20C": 0.266,
+      "zero_sequence_resistance_20C": 0.845,
+      "zero_sequence_reactance_50hz": 0.0557,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 701,
+          "trefoil_bonded": 759
+        },
+        "in_ground": {
+          "trefoil_solid": 542,
+          "trefoil_bonded": 640
+        },
+        "fault_current_1s_kA": {
+          "conductor": 57.2,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 500,
+      "product_code": "XNHP30AA003",
+      "overall_diameter_mm": 112.9,
+      "max_dc_resistance_20C": 0.0373,
+      "ac_resistance_trefoil_touching": 0.0513,
+      "ac_resistance_flat_touching": 0.0513,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.099,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 8100,
+      "capacitance_uF_per_km": 0.297,
+      "charging_current_per_phase": 1.77,
+      "dielectric_loss_per_phase": 135,
+      "max_dielectric_stress_kV_per_mm": 2.93,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 0.835,
+      "zero_sequence_reactance_50hz": 0.0524,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 797,
+          "trefoil_bonded": 864
+        },
+        "in_ground": {
+          "trefoil_solid": 610,
+          "trefoil_bonded": 718
+        },
+        "fault_current_1s_kA": {
+          "conductor": 71.5,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 50,
+      "product_code": "XNHA19AA003",
+      "overall_diameter_mm": 69.5,
+      "max_dc_resistance_20C": 0.641,
+      "ac_resistance_trefoil_touching": 0.821,
+      "ac_resistance_flat_touching": 0.821,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.147,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 18000,
+      "capacitance_uF_per_km": 0.134,
+      "charging_current_per_phase": 0.798,
+      "dielectric_loss_per_phase": 60.7,
+      "max_dielectric_stress_kV_per_mm": 4.04,
+      "screen_dc_resistance_20C": 0.559,
+      "zero_sequence_resistance_20C": 2.32,
+      "zero_sequence_reactance_50hz": 0.0985,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 158,
+          "trefoil_bonded": 168
+        },
+        "in_ground": {
+          "trefoil_solid": 121,
+          "trefoil_bonded": 159
+        },
+        "fault_current_1s_kA": {
+          "conductor": 4.73,
+          "screen": 4.8
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 70,
+      "product_code": "XNHA20AA003",
+      "overall_diameter_mm": 73.1,
+      "max_dc_resistance_20C": 0.443,
+      "ac_resistance_trefoil_touching": 0.568,
+      "ac_resistance_flat_touching": 0.568,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.136,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 16000,
+      "capacitance_uF_per_km": 0.148,
+      "charging_current_per_phase": 0.885,
+      "dielectric_loss_per_phase": 67.3,
+      "max_dielectric_stress_kV_per_mm": 3.81,
+      "screen_dc_resistance_20C": 0.392,
+      "zero_sequence_resistance_20C": 1.62,
+      "zero_sequence_reactance_50hz": 0.0879,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 196,
+          "trefoil_bonded": 209
+        },
+        "in_ground": {
+          "trefoil_solid": 153,
+          "trefoil_bonded": 194
+        },
+        "fault_current_1s_kA": {
+          "conductor": 6.62,
+          "screen": 6.82
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 95,
+      "product_code": "XNHA22AA003",
+      "overall_diameter_mm": 77.0,
+      "max_dc_resistance_20C": 0.32,
+      "ac_resistance_trefoil_touching": 0.41,
+      "ac_resistance_flat_touching": 0.41,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.129,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 15000,
+      "capacitance_uF_per_km": 0.164,
+      "charging_current_per_phase": 0.977,
+      "dielectric_loss_per_phase": 74.3,
+      "max_dielectric_stress_kV_per_mm": 3.62,
+      "screen_dc_resistance_20C": 0.294,
+      "zero_sequence_resistance_20C": 1.2,
+      "zero_sequence_reactance_50hz": 0.0812,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 237,
+          "trefoil_bonded": 254
+        },
+        "in_ground": {
+          "trefoil_solid": 184,
+          "trefoil_bonded": 232
+        },
+        "fault_current_1s_kA": {
+          "conductor": 8.99,
+          "screen": 9.09
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 120,
+      "product_code": "XNHA23AA003",
+      "overall_diameter_mm": 80.2,
+      "max_dc_resistance_20C": 0.253,
+      "ac_resistance_trefoil_touching": 0.325,
+      "ac_resistance_flat_touching": 0.325,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.124,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 14000,
+      "capacitance_uF_per_km": 0.176,
+      "charging_current_per_phase": 1.05,
+      "dielectric_loss_per_phase": 79.9,
+      "max_dielectric_stress_kV_per_mm": 3.5,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 1.05,
+      "zero_sequence_reactance_50hz": 0.0766,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 272,
+          "trefoil_bonded": 292
+        },
+        "in_ground": {
+          "trefoil_solid": 210,
+          "trefoil_bonded": 264
+        },
+        "fault_current_1s_kA": {
+          "conductor": 11.4,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 150,
+      "product_code": "XNHA24AA003",
+      "overall_diameter_mm": 83.9,
+      "max_dc_resistance_20C": 0.206,
+      "ac_resistance_trefoil_touching": 0.264,
+      "ac_resistance_flat_touching": 0.264,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.12,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 13000,
+      "capacitance_uF_per_km": 0.189,
+      "charging_current_per_phase": 1.13,
+      "dielectric_loss_per_phase": 85.5,
+      "max_dielectric_stress_kV_per_mm": 3.4,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 1.0,
+      "zero_sequence_reactance_50hz": 0.0731,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 307,
+          "trefoil_bonded": 330
+        },
+        "in_ground": {
+          "trefoil_solid": 236,
+          "trefoil_bonded": 295
+        },
+        "fault_current_1s_kA": {
+          "conductor": 14.2,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 185,
+      "product_code": "XNHA25AA003",
+      "overall_diameter_mm": 87.3,
+      "max_dc_resistance_20C": 0.164,
+      "ac_resistance_trefoil_touching": 0.211,
+      "ac_resistance_flat_touching": 0.211,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.117,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 12000,
+      "capacitance_uF_per_km": 0.202,
+      "charging_current_per_phase": 1.2,
+      "dielectric_loss_per_phase": 91.5,
+      "max_dielectric_stress_kV_per_mm": 3.31,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 0.961,
+      "zero_sequence_reactance_50hz": 0.0694,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 351,
+          "trefoil_bonded": 378
+        },
+        "in_ground": {
+          "trefoil_solid": 268,
+          "trefoil_bonded": 334
+        },
+        "fault_current_1s_kA": {
+          "conductor": 17.5,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 240,
+      "product_code": "XNHA26AA003",
+      "overall_diameter_mm": 92.9,
+      "max_dc_resistance_20C": 0.125,
+      "ac_resistance_trefoil_touching": 0.161,
+      "ac_resistance_flat_touching": 0.161,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.112,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 11000,
+      "capacitance_uF_per_km": 0.222,
+      "charging_current_per_phase": 1.32,
+      "dielectric_loss_per_phase": 101,
+      "max_dielectric_stress_kV_per_mm": 3.2,
+      "screen_dc_resistance_20C": 0.266,
+      "zero_sequence_resistance_20C": 0.923,
+      "zero_sequence_reactance_50hz": 0.0647,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 413,
+          "trefoil_bonded": 445
+        },
+        "in_ground": {
+          "trefoil_solid": 312,
+          "trefoil_bonded": 388
+        },
+        "fault_current_1s_kA": {
+          "conductor": 22.7,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 300,
+      "product_code": "XNHA27AA003",
+      "overall_diameter_mm": 98.1,
+      "max_dc_resistance_20C": 0.1,
+      "ac_resistance_trefoil_touching": 0.13,
+      "ac_resistance_flat_touching": 0.13,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.108,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 10000,
+      "capacitance_uF_per_km": 0.242,
+      "charging_current_per_phase": 1.44,
+      "dielectric_loss_per_phase": 110,
+      "max_dielectric_stress_kV_per_mm": 3.11,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 0.897,
+      "zero_sequence_reactance_50hz": 0.0614,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 472,
+          "trefoil_bonded": 509
+        },
+        "in_ground": {
+          "trefoil_solid": 354,
+          "trefoil_bonded": 438
+        },
+        "fault_current_1s_kA": {
+          "conductor": 28.4,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 400,
+      "product_code": "XNHA28AA003",
+      "overall_diameter_mm": 104.8,
+      "max_dc_resistance_20C": 0.0778,
+      "ac_resistance_trefoil_touching": 0.102,
+      "ac_resistance_flat_touching": 0.102,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.103,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 9100,
+      "capacitance_uF_per_km": 0.267,
+      "charging_current_per_phase": 1.59,
+      "dielectric_loss_per_phase": 121,
+      "max_dielectric_stress_kV_per_mm": 3.02,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 0.874,
+      "zero_sequence_reactance_50hz": 0.0565,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 548,
+          "trefoil_bonded": 593
+        },
+        "in_ground": {
+          "trefoil_solid": 424,
+          "trefoil_bonded": 502
+        },
+        "fault_current_1s_kA": {
+          "conductor": 37.8,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 500,
+      "product_code": "XNHA30AA003",
+      "overall_diameter_mm": 112.9,
+      "max_dc_resistance_20C": 0.0617,
+      "ac_resistance_trefoil_touching": 0.0815,
+      "ac_resistance_flat_touching": 0.0815,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.099,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 8100,
+      "capacitance_uF_per_km": 0.297,
+      "charging_current_per_phase": 1.77,
+      "dielectric_loss_per_phase": 135,
+      "max_dielectric_stress_kV_per_mm": 2.93,
+      "screen_dc_resistance_20C": 0.265,
+      "zero_sequence_resistance_20C": 0.858,
+      "zero_sequence_reactance_50hz": 0.0524,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 632,
+          "trefoil_bonded": 686
+        },
+        "in_ground": {
+          "trefoil_solid": 484,
+          "trefoil_bonded": 570
+        },
+        "fault_current_1s_kA": {
+          "conductor": 47.3,
+          "screen": 10.1
+        }
+      }
+    }
+  ]
+}

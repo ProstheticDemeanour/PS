@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ConductorsGetParams",
+  "type": "object",
+  "properties": {
+    "dataDir": {
+      "type": "string",
+      "description": "Data directory. Default: the core's --data-dir, else $POWERSYSTEMS_DATA, else ./data"
+    },
+    "codename": {
+      "type": "string",
+      "description": "Conductor codename, case-insensitive"
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "codename"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "psc-ui-lint-toolchain",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ESLint lives in its own folder because type-aware linting needs the TypeScript compiler API, which TypeScript 7 does not ship. See eslint.config.js.",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0"
+  }
+}

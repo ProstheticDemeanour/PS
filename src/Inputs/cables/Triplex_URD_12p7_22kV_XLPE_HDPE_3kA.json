@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "manufacturer": "Nexans Olex",
+    "catalogue": "OLC12641",
+    "standard": "AS/NZS 1429.1",
+    "construction": "Three Core URD Triplex Ind. Screened, Water Blocking Taped/HDPE Sheathed",
+    "voltage_rating": "12.7/22kV",
+    "insulation": "XLPE",
+    "temperature_rating_C": 90,
+    "fault_level": "up to 10kA",
+    "notes": "Current ratings per IEC 60287. Standard conditions: 90\u00b0C conductor, 40\u00b0C air, 25\u00b0C soil, rho=1.2 K.m/W, 0.8m burial. Screens solidly bonded both ends. Light duty 3kA screen. Aluminium conductors only."
+  },
+  "cables": [
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 35,
+      "product_code": "XLZA18TJ003",
+      "overall_diameter_mm": 58.2,
+      "max_dc_resistance_20C": 0.868,
+      "ac_resistance_trefoil_touching": 1.11,
+      "ac_resistance_flat_touching": 1.11,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.149,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 15000,
+      "capacitance_uF_per_km": 0.157,
+      "charging_current_per_phase": 0.626,
+      "dielectric_loss_per_phase": 31.8,
+      "max_dielectric_stress_kV_per_mm": 3.62,
+      "screen_dc_resistance_20C": 0.886,
+      "zero_sequence_resistance_20C": 1.75,
+      "zero_sequence_reactance_50hz": 0.0919,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 134,
+          "trefoil_bonded": 142
+        },
+        "in_ground": {
+          "trefoil_solid": 101,
+          "trefoil_bonded": 136
+        },
+        "fault_current_1s_kA": {
+          "conductor": 3.31,
+          "screen": 3.03
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 95,
+      "product_code": "XLZA22TJ003",
+      "overall_diameter_mm": 68.2,
+      "max_dc_resistance_20C": 0.32,
+      "ac_resistance_trefoil_touching": 0.41,
+      "ac_resistance_flat_touching": 0.41,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.125,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 11000,
+      "capacitance_uF_per_km": 0.214,
+      "charging_current_per_phase": 0.855,
+      "dielectric_loss_per_phase": 43.4,
+      "max_dielectric_stress_kV_per_mm": 3.17,
+      "screen_dc_resistance_20C": 0.883,
+      "zero_sequence_resistance_20C": 1.2,
+      "zero_sequence_reactance_50hz": 0.0697,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 242,
+          "trefoil_bonded": 257
+        },
+        "in_ground": {
+          "trefoil_solid": 181,
+          "trefoil_bonded": 234
+        },
+        "fault_current_1s_kA": {
+          "conductor": 8.99,
+          "screen": 3.03
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 185,
+      "product_code": "XLZA25TJ003",
+      "overall_diameter_mm": 78.4,
+      "max_dc_resistance_20C": 0.164,
+      "ac_resistance_trefoil_touching": 0.211,
+      "ac_resistance_flat_touching": 0.211,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.114,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 9000,
+      "capacitance_uF_per_km": 0.269,
+      "charging_current_per_phase": 1.07,
+      "dielectric_loss_per_phase": 54.5,
+      "max_dielectric_stress_kV_per_mm": 2.95,
+      "screen_dc_resistance_20C": 0.885,
+      "zero_sequence_resistance_20C": 1.05,
+      "zero_sequence_reactance_50hz": 0.0591,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 362,
+          "trefoil_bonded": 384
+        },
+        "in_ground": {
+          "trefoil_solid": 272,
+          "trefoil_bonded": 336
+        },
+        "fault_current_1s_kA": {
+          "conductor": 17.5,
+          "screen": 3.03
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 240,
+      "product_code": "XLZA26TJ003",
+      "overall_diameter_mm": 83.4,
+      "max_dc_resistance_20C": 0.125,
+      "ac_resistance_trefoil_touching": 0.161,
+      "ac_resistance_flat_touching": 0.161,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.109,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 8100,
+      "capacitance_uF_per_km": 0.298,
+      "charging_current_per_phase": 1.19,
+      "dielectric_loss_per_phase": 60.4,
+      "max_dielectric_stress_kV_per_mm": 2.87,
+      "screen_dc_resistance_20C": 0.883,
+      "zero_sequence_resistance_20C": 1.01,
+      "zero_sequence_reactance_50hz": 0.055,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 427,
+          "trefoil_bonded": 454
+        },
+        "in_ground": {
+          "trefoil_solid": 317,
+          "trefoil_bonded": 390
+        },
+        "fault_current_1s_kA": {
+          "conductor": 22.7,
+          "screen": 3.03
+        }
+      }
+    }
+  ]
+}

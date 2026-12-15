@@ -1,0 +1,122 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TransmissionSweepParams",
+  "type": "object",
+  "properties": {
+    "dataDir": {
+      "type": "string",
+      "description": "Data directory. Default: the core's --data-dir, else $POWERSYSTEMS_DATA, else ./data"
+    },
+    "base": {
+      "type": "string",
+      "description": "Base .linetool file. Default: <dataDir>/base_line.linetool"
+    },
+    "line": {
+      "type": "string",
+      "description": "Line definition: a .json path, or a name in <linesDir>. Layered over the base file"
+    },
+    "linesDir": {
+      "type": "string",
+      "description": "Lines directory. Default: <dataDir>/lines"
+    },
+    "conductor": {
+      "type": "string",
+      "description": "Conductor codename from the conductor database. Beats a conductor named in the line file"
+    },
+    "voltage": {
+      "type": "number",
+      "description": "Line-to-line voltage (kV)"
+    },
+    "current": {
+      "type": "number",
+      "description": "Line current (A)"
+    },
+    "length": {
+      "type": "number",
+      "description": "Line length (km)"
+    },
+    "freq": {
+      "type": "number",
+      "description": "System frequency (Hz)"
+    },
+    "x1": {
+      "type": "number",
+      "description": "Phase A x (m)"
+    },
+    "y1": {
+      "type": "number",
+      "description": "Phase A height (m)"
+    },
+    "x2": {
+      "type": "number",
+      "description": "Phase B x (m)"
+    },
+    "y2": {
+      "type": "number",
+      "description": "Phase B height (m)"
+    },
+    "x3": {
+      "type": "number",
+      "description": "Phase C x (m)"
+    },
+    "y3": {
+      "type": "number",
+      "description": "Phase C height (m)"
+    },
+    "ds": {
+      "type": "number",
+      "description": "Conductor GMR, used for inductance (m)"
+    },
+    "radius": {
+      "type": "number",
+      "description": "Conductor outer radius, used for capacitance (m)"
+    },
+    "diameter": {
+      "type": "number",
+      "description": "Conductor outer diameter. Sets the radius; radius wins when both are given (m)"
+    },
+    "rAc": {
+      "type": "number",
+      "description": "AC resistance per phase (ohm/km)"
+    },
+    "bundleNo": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Sub-conductors per phase (regular n-gon)"
+    },
+    "bundleSpace": {
+      "type": "number",
+      "description": "Adjacent sub-conductor spacing (m)"
+    },
+    "variable": {
+      "enum": [
+        "length",
+        "voltage",
+        "current",
+        "frequency"
+      ],
+      "description": "Quantity to sweep"
+    },
+    "from": {
+      "type": "number",
+      "description": "First value, in the unit of the variable"
+    },
+    "to": {
+      "type": "number",
+      "description": "Last value, in the unit of the variable"
+    },
+    "pointCount": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 100000,
+      "default": 200,
+      "description": "Number of evenly spaced points. Ask for 2 to 4 times the plot width in pixels"
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "variable",
+    "from",
+    "to"
+  ]
+}

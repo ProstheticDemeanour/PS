@@ -1,11 +1,14 @@
 // vi command: compute electrical quantities from whatever you know.
 #include "vi_command.hpp"
 
+#include "cliout.hpp"
+
 #include <iostream>
 #include <string>
 #include <vector>
 
 using namespace LineTool;
+namespace co = cliout;
 
 std::string vi_command::getName() const {
     return "vi";
@@ -75,7 +78,6 @@ static bool flagValue(const std::string& arg, const char* name, std::size_t& i,
 
 int vi_command::execute(const std::vector<std::string>& args)
 {
-    print::Style st;
     ElectricalParams p;
     std::vector<std::string> tokens;
     int digits = 5;
@@ -88,10 +90,10 @@ int vi_command::execute(const std::vector<std::string>& args)
         bool missing = false;
 
         if (a == "-h" || a == "--help")      { help = true; continue; }
-        if (a == "--json")                   { st.format = print::Format::Json; continue; }
-        if (a == "--terse")                  { st.format = print::Format::Terse; continue; }
-        if (a == "--ascii")                  { st.sym = print::Symbols::ascii(); continue; }
-        if (a == "--no-color")               { st.color = print::ColorMode::Never; continue; }
+        if (a == "--json")                   { co::config().format = co::Format::Json; continue; }
+        if (a == "--terse")                  { co::config().format = co::Format::Terse; continue; }
+        if (a == "--ascii")                  { co::set_unicode(false); continue; }
+        if (a == "--no-color")               { co::config().color = co::ColorMode::Never; continue; }
         if (flagValue(a, "--phases", i, args, v, missing)) {
             if (missing) errors.push_back("--phases needs a value");
             else if (v == "1") { p.phases = 1; p.phasesSource = Source::Given; }
@@ -120,7 +122,7 @@ int vi_command::execute(const std::vector<std::string>& args)
     }
 
     if (!errors.empty()) {
-        for (const auto& e : errors) print::error(e, st);
+        for (const auto& e : errors) co::error(e);
         return 1;
     }
     if (help || tokens.empty()) { showHelp(); return 0; }
@@ -130,25 +132,26 @@ int vi_command::execute(const std::vector<std::string>& args)
         if (!err.empty()) errors.push_back(err);
     }
     if (!errors.empty()) {
-        for (const auto& e : errors) print::error(e, st);
+        for (const auto& e : errors) co::error(e);
         return 1;
     }
 
     const quickcalc::Report rep = quickcalc::solve(p);
 
-    quickcalc::makeGrid(p, st, digits).print(std::cout);
+    co::header(quickcalc::tableTitle(p));
+    quickcalc::makeTable(p, digits).print();
 
-    if (st.format == print::Format::Human && !rep.notComputed.empty()) {
+    if (co::config().format == co::Format::Human && !rep.notComputed.empty()) {
         std::string list;
         for (const auto& n : rep.notComputed) list += (list.empty() ? "" : ", ") + n;
-        std::cout << "\nnot determined: " << list;
-        if (!rep.hint.empty()) std::cout << " (" << rep.hint << ")";
-        std::cout << '\n';
+        std::string line = "\n" + co::muted("not determined: " + list);
+        if (!rep.hint.empty()) line += co::muted(" (" + rep.hint + ")");
+        co::println(line);
     }
 
-    for (const auto& c : rep.conflicts) print::warning(c, st);
+    for (const auto& c : rep.conflicts) co::warn(c);
     if (rep.assumedLagging)
-        print::warning("lag or lead not given, assumed lagging (inductive); "
-                       "add lag or lead to the pf, or a signed Q, X or angle", st);
+        co::warn("lag or lead not given, assumed lagging (inductive); "
+                 "add lag or lead to the pf, or a signed Q, X or angle");
     return 0;
 }

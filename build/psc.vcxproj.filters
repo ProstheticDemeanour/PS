@@ -10,6 +10,27 @@
     <ClCompile Include="C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Commands\vi_command.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Commands\transmission_command.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Commands\rpc_command.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Commands\cable_command.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Core\line_service.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Core\rpc_frame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Core\rpc_server.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\src\Core\rpc_methods.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <CustomBuild Include="C:\Users\KurejsepiD\OneDrive - AECOM\Documents\30 Engineering\31 Source\PS\CMakeLists.txt" />

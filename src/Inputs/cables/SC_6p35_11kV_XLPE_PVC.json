@@ -1,0 +1,1275 @@
+{
+  "meta": {
+    "manufacturer": "Nexans Olex",
+    "catalogue": "OLC12641",
+    "standard": "AS/NZS 1429.1",
+    "construction": "Single Core Screened & PVC Sheathed",
+    "voltage_rating": "6.35/11kV",
+    "insulation": "XLPE",
+    "temperature_rating_C": 90,
+    "fault_level": "up to 10kA",
+    "notes": "Current ratings per IEC 60287. Standard conditions: 90\u00b0C conductor, 40\u00b0C air, 25\u00b0C soil, rho=1.2 K.m/W, 0.8m burial. Screens solidly bonded both ends."
+  },
+  "cables": [
+    {
+      "conductor_material": "copper",
+      "size_mm2": 16,
+      "product_code": "XJHP15AA001",
+      "overall_diameter_mm": 20.2,
+      "max_dc_resistance_20C": 1.15,
+      "ac_resistance_trefoil_touching": 1.47,
+      "ac_resistance_flat_touching": 1.47,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.161,
+      "inductive_reactance_flat_touching": 0.176,
+      "inductive_reactance_flat_spaced": 0.222,
+      "insulation_resistance_20C_Mohm_km": 14000,
+      "capacitance_uF_per_km": 0.177,
+      "charging_current_per_phase": 0.354,
+      "dielectric_loss_per_phase": 8.98,
+      "max_dielectric_stress_kV_per_mm": 2.77,
+      "screen_dc_resistance_20C": 1.14,
+      "zero_sequence_resistance_20C": 2.29,
+      "zero_sequence_reactance_50hz": 0.0922,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 114,
+          "trefoil_bonded": 134
+        },
+        "in_ground": {
+          "trefoil_solid": 106,
+          "trefoil_bonded": 112,
+          "flat_solid": 81,
+          "flat_bonded": 116
+        },
+        "in_duct": {
+          "trefoil_solid": 118,
+          "trefoil_bonded": 113,
+          "flat_solid": 103,
+          "flat_bonded": 104,
+          "flat_spaced_solid": 101,
+          "flat_spaced_bonded": 91
+        },
+        "fault_current_1s_kA": {
+          "conductor": 2.29,
+          "screen": 2.36
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 25,
+      "product_code": "XJHP17AA001",
+      "overall_diameter_mm": 21.2,
+      "max_dc_resistance_20C": 0.727,
+      "ac_resistance_trefoil_touching": 0.927,
+      "ac_resistance_flat_touching": 0.927,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.152,
+      "inductive_reactance_flat_touching": 0.167,
+      "inductive_reactance_flat_spaced": 0.213,
+      "insulation_resistance_20C_Mohm_km": 12000,
+      "capacitance_uF_per_km": 0.198,
+      "charging_current_per_phase": 0.394,
+      "dielectric_loss_per_phase": 10.0,
+      "max_dielectric_stress_kV_per_mm": 2.65,
+      "screen_dc_resistance_20C": 0.74,
+      "zero_sequence_resistance_20C": 1.47,
+      "zero_sequence_reactance_50hz": 0.0845,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 148,
+          "trefoil_bonded": 173
+        },
+        "in_ground": {
+          "trefoil_solid": 137,
+          "trefoil_bonded": 145,
+          "flat_solid": 103,
+          "flat_bonded": 148
+        },
+        "in_duct": {
+          "trefoil_solid": 150,
+          "trefoil_bonded": 145,
+          "flat_solid": 131,
+          "flat_bonded": 131,
+          "flat_spaced_solid": 129,
+          "flat_spaced_bonded": 117
+        },
+        "fault_current_1s_kA": {
+          "conductor": 3.57,
+          "screen": 3.62
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 35,
+      "product_code": "XJHP18AA001",
+      "overall_diameter_mm": 23.2,
+      "max_dc_resistance_20C": 0.524,
+      "ac_resistance_trefoil_touching": 0.668,
+      "ac_resistance_flat_touching": 0.668,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.147,
+      "inductive_reactance_flat_touching": 0.163,
+      "inductive_reactance_flat_spaced": 0.208,
+      "insulation_resistance_20C_Mohm_km": 11000,
+      "capacitance_uF_per_km": 0.219,
+      "charging_current_per_phase": 0.436,
+      "dielectric_loss_per_phase": 11.1,
+      "max_dielectric_stress_kV_per_mm": 2.55,
+      "screen_dc_resistance_20C": 0.527,
+      "zero_sequence_resistance_20C": 1.05,
+      "zero_sequence_reactance_50hz": 0.08,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 182,
+          "trefoil_bonded": 211
+        },
+        "in_ground": {
+          "trefoil_solid": 168,
+          "trefoil_bonded": 178,
+          "flat_solid": 125,
+          "flat_bonded": 177
+        },
+        "in_duct": {
+          "trefoil_solid": 179,
+          "trefoil_bonded": 174,
+          "flat_solid": 156,
+          "flat_bonded": 156,
+          "flat_spaced_solid": 154,
+          "flat_spaced_bonded": 140
+        },
+        "fault_current_1s_kA": {
+          "conductor": 5.0,
+          "screen": 5.09
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 50,
+      "product_code": "XJHP19AA001",
+      "overall_diameter_mm": 24.4,
+      "max_dc_resistance_20C": 0.387,
+      "ac_resistance_trefoil_touching": 0.494,
+      "ac_resistance_flat_touching": 0.494,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.14,
+      "inductive_reactance_flat_touching": 0.155,
+      "inductive_reactance_flat_spaced": 0.201,
+      "insulation_resistance_20C_Mohm_km": 10000,
+      "capacitance_uF_per_km": 0.242,
+      "charging_current_per_phase": 0.484,
+      "dielectric_loss_per_phase": 12.3,
+      "max_dielectric_stress_kV_per_mm": 2.46,
+      "screen_dc_resistance_20C": 0.371,
+      "zero_sequence_resistance_20C": 0.758,
+      "zero_sequence_reactance_50hz": 0.0742,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 216,
+          "trefoil_bonded": 251
+        },
+        "in_ground": {
+          "trefoil_solid": 201,
+          "trefoil_bonded": 213,
+          "flat_solid": 150,
+          "flat_bonded": 208
+        },
+        "in_duct": {
+          "trefoil_solid": 208,
+          "trefoil_bonded": 204,
+          "flat_solid": 181,
+          "flat_bonded": 180,
+          "flat_spaced_solid": 180,
+          "flat_spaced_bonded": 167
+        },
+        "fault_current_1s_kA": {
+          "conductor": 7.15,
+          "screen": 7.22
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 70,
+      "product_code": "XJHP20AA001",
+      "overall_diameter_mm": 26.9,
+      "max_dc_resistance_20C": 0.268,
+      "ac_resistance_trefoil_touching": 0.342,
+      "ac_resistance_flat_touching": 0.342,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.135,
+      "inductive_reactance_flat_touching": 0.15,
+      "inductive_reactance_flat_spaced": 0.196,
+      "insulation_resistance_20C_Mohm_km": 8800,
+      "capacitance_uF_per_km": 0.275,
+      "charging_current_per_phase": 0.549,
+      "dielectric_loss_per_phase": 13.9,
+      "max_dielectric_stress_kV_per_mm": 2.37,
+      "screen_dc_resistance_20C": 0.266,
+      "zero_sequence_resistance_20C": 0.534,
+      "zero_sequence_reactance_50hz": 0.0689,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 269,
+          "trefoil_bonded": 308
+        },
+        "in_ground": {
+          "trefoil_solid": 251,
+          "trefoil_bonded": 266,
+          "flat_solid": 184,
+          "flat_bonded": 251
+        },
+        "in_duct": {
+          "trefoil_solid": 248,
+          "trefoil_bonded": 249,
+          "flat_solid": 216,
+          "flat_bonded": 212,
+          "flat_spaced_solid": 217,
+          "flat_spaced_bonded": 204
+        },
+        "fault_current_1s_kA": {
+          "conductor": 10.0,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 95,
+      "product_code": "XJHP22AA001",
+      "overall_diameter_mm": 27.9,
+      "max_dc_resistance_20C": 0.193,
+      "ac_resistance_trefoil_touching": 0.247,
+      "ac_resistance_flat_touching": 0.247,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.122,
+      "inductive_reactance_flat_touching": 0.138,
+      "inductive_reactance_flat_spaced": 0.183,
+      "insulation_resistance_20C_Mohm_km": 7700,
+      "capacitance_uF_per_km": 0.314,
+      "charging_current_per_phase": 0.626,
+      "dielectric_loss_per_phase": 15.9,
+      "max_dielectric_stress_kV_per_mm": 2.3,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.457,
+      "zero_sequence_reactance_50hz": 0.0594,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 323,
+          "trefoil_bonded": 368
+        },
+        "in_ground": {
+          "trefoil_solid": 302,
+          "trefoil_bonded": 321,
+          "flat_solid": 219,
+          "flat_bonded": 297
+        },
+        "in_duct": {
+          "trefoil_solid": 291,
+          "trefoil_bonded": 296,
+          "flat_solid": 253,
+          "flat_bonded": 246,
+          "flat_spaced_solid": 256,
+          "flat_spaced_bonded": 242
+        },
+        "fault_current_1s_kA": {
+          "conductor": 13.6,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 120,
+      "product_code": "XJHP23AA001",
+      "overall_diameter_mm": 29.4,
+      "max_dc_resistance_20C": 0.153,
+      "ac_resistance_trefoil_touching": 0.196,
+      "ac_resistance_flat_touching": 0.195,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.117,
+      "inductive_reactance_flat_touching": 0.133,
+      "inductive_reactance_flat_spaced": 0.178,
+      "insulation_resistance_20C_Mohm_km": 7000,
+      "capacitance_uF_per_km": 0.346,
+      "charging_current_per_phase": 0.689,
+      "dielectric_loss_per_phase": 17.5,
+      "max_dielectric_stress_kV_per_mm": 2.25,
+      "screen_dc_resistance_20C": 0.264,
+      "zero_sequence_resistance_20C": 0.417,
+      "zero_sequence_reactance_50hz": 0.0556,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 370,
+          "trefoil_bonded": 420
+        },
+        "in_ground": {
+          "trefoil_solid": 348,
+          "trefoil_bonded": 370,
+          "flat_solid": 257,
+          "flat_bonded": 334
+        },
+        "in_duct": {
+          "trefoil_solid": 325,
+          "trefoil_bonded": 336,
+          "flat_solid": 284,
+          "flat_bonded": 274,
+          "flat_spaced_solid": 289,
+          "flat_spaced_bonded": 279
+        },
+        "fault_current_1s_kA": {
+          "conductor": 17.1,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 150,
+      "product_code": "XJHP24AA001",
+      "overall_diameter_mm": 31.1,
+      "max_dc_resistance_20C": 0.124,
+      "ac_resistance_trefoil_touching": 0.16,
+      "ac_resistance_flat_touching": 0.159,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.114,
+      "inductive_reactance_flat_touching": 0.129,
+      "inductive_reactance_flat_spaced": 0.175,
+      "insulation_resistance_20C_Mohm_km": 6400,
+      "capacitance_uF_per_km": 0.374,
+      "charging_current_per_phase": 0.747,
+      "dielectric_loss_per_phase": 19.0,
+      "max_dielectric_stress_kV_per_mm": 2.21,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.388,
+      "zero_sequence_reactance_50hz": 0.0527,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 416,
+          "trefoil_bonded": 468
+        },
+        "in_ground": {
+          "trefoil_solid": 393,
+          "trefoil_bonded": 419,
+          "flat_solid": 288,
+          "flat_bonded": 370
+        },
+        "in_duct": {
+          "trefoil_solid": 356,
+          "trefoil_bonded": 374,
+          "flat_solid": 314,
+          "flat_bonded": 300,
+          "flat_spaced_solid": 322,
+          "flat_spaced_bonded": 311
+        },
+        "fault_current_1s_kA": {
+          "conductor": 21.4,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 185,
+      "product_code": "XJHP25AA001",
+      "overall_diameter_mm": 32.7,
+      "max_dc_resistance_20C": 0.0991,
+      "ac_resistance_trefoil_touching": 0.128,
+      "ac_resistance_flat_touching": 0.127,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.111,
+      "inductive_reactance_flat_touching": 0.126,
+      "inductive_reactance_flat_spaced": 0.172,
+      "insulation_resistance_20C_Mohm_km": 5900,
+      "capacitance_uF_per_km": 0.407,
+      "charging_current_per_phase": 0.811,
+      "dielectric_loss_per_phase": 20.6,
+      "max_dielectric_stress_kV_per_mm": 2.17,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.363,
+      "zero_sequence_reactance_50hz": 0.0499,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 471,
+          "trefoil_bonded": 525
+        },
+        "in_ground": {
+          "trefoil_solid": 448,
+          "trefoil_bonded": 478,
+          "flat_solid": 325,
+          "flat_bonded": 412
+        },
+        "in_duct": {
+          "trefoil_solid": 392,
+          "trefoil_bonded": 420,
+          "flat_solid": 347,
+          "flat_bonded": 328,
+          "flat_spaced_solid": 359,
+          "flat_spaced_bonded": 350
+        },
+        "fault_current_1s_kA": {
+          "conductor": 26.4,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 240,
+      "product_code": "XJHP26AA001",
+      "overall_diameter_mm": 35.3,
+      "max_dc_resistance_20C": 0.0754,
+      "ac_resistance_trefoil_touching": 0.098,
+      "ac_resistance_flat_touching": 0.0973,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.106,
+      "inductive_reactance_flat_touching": 0.122,
+      "inductive_reactance_flat_spaced": 0.167,
+      "insulation_resistance_20C_Mohm_km": 5300,
+      "capacitance_uF_per_km": 0.456,
+      "charging_current_per_phase": 0.909,
+      "dielectric_loss_per_phase": 23.1,
+      "max_dielectric_stress_kV_per_mm": 2.13,
+      "screen_dc_resistance_20C": 0.262,
+      "zero_sequence_resistance_20C": 0.339,
+      "zero_sequence_reactance_50hz": 0.0465,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 548,
+          "trefoil_bonded": 602
+        },
+        "in_ground": {
+          "trefoil_solid": 525,
+          "trefoil_bonded": 561,
+          "flat_solid": 376,
+          "flat_bonded": 467
+        },
+        "in_duct": {
+          "trefoil_solid": 439,
+          "trefoil_bonded": 482,
+          "flat_solid": 391,
+          "flat_bonded": 365,
+          "flat_spaced_solid": 410,
+          "flat_spaced_bonded": 402
+        },
+        "fault_current_1s_kA": {
+          "conductor": 34.3,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 300,
+      "product_code": "XJHP27AA001",
+      "overall_diameter_mm": 37.9,
+      "max_dc_resistance_20C": 0.0601,
+      "ac_resistance_trefoil_touching": 0.0791,
+      "ac_resistance_flat_touching": 0.0781,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.104,
+      "inductive_reactance_flat_touching": 0.119,
+      "inductive_reactance_flat_spaced": 0.165,
+      "insulation_resistance_20C_Mohm_km": 4800,
+      "capacitance_uF_per_km": 0.503,
+      "charging_current_per_phase": 1.0,
+      "dielectric_loss_per_phase": 25.5,
+      "max_dielectric_stress_kV_per_mm": 2.1,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.324,
+      "zero_sequence_reactance_50hz": 0.0444,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 617,
+          "trefoil_bonded": 670
+        },
+        "in_ground": {
+          "trefoil_solid": 598,
+          "trefoil_bonded": 639,
+          "flat_solid": 438,
+          "flat_bonded": 516
+        },
+        "in_duct": {
+          "trefoil_solid": 478,
+          "trefoil_bonded": 538,
+          "flat_solid": 431,
+          "flat_bonded": 397,
+          "flat_spaced_solid": 457,
+          "flat_spaced_bonded": 462
+        },
+        "fault_current_1s_kA": {
+          "conductor": 42.9,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 400,
+      "product_code": "XJHP28AA001",
+      "overall_diameter_mm": 41.2,
+      "max_dc_resistance_20C": 0.047,
+      "ac_resistance_trefoil_touching": 0.0631,
+      "ac_resistance_flat_touching": 0.0618,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.0988,
+      "inductive_reactance_flat_touching": 0.115,
+      "inductive_reactance_flat_spaced": 0.161,
+      "insulation_resistance_20C_Mohm_km": 4300,
+      "capacitance_uF_per_km": 0.561,
+      "charging_current_per_phase": 1.12,
+      "dielectric_loss_per_phase": 28.5,
+      "max_dielectric_stress_kV_per_mm": 2.07,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.312,
+      "zero_sequence_reactance_50hz": 0.0412,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 701,
+          "trefoil_bonded": 750
+        },
+        "in_ground": {
+          "trefoil_solid": 687,
+          "trefoil_bonded": 735,
+          "flat_solid": 497,
+          "flat_bonded": 571
+        },
+        "in_duct": {
+          "trefoil_solid": 522,
+          "trefoil_bonded": 605,
+          "flat_solid": 474,
+          "flat_bonded": 431,
+          "flat_spaced_solid": 510,
+          "flat_spaced_bonded": 519
+        },
+        "fault_current_1s_kA": {
+          "conductor": 57.2,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 500,
+      "product_code": "XJHP30AA001",
+      "overall_diameter_mm": 44.3,
+      "max_dc_resistance_20C": 0.0366,
+      "ac_resistance_trefoil_touching": 0.0508,
+      "ac_resistance_flat_touching": 0.0489,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.097,
+      "inductive_reactance_flat_touching": 0.112,
+      "inductive_reactance_flat_spaced": 0.158,
+      "insulation_resistance_20C_Mohm_km": 3900,
+      "capacitance_uF_per_km": 0.62,
+      "charging_current_per_phase": 1.24,
+      "dielectric_loss_per_phase": 31.4,
+      "max_dielectric_stress_kV_per_mm": 2.05,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.302,
+      "zero_sequence_reactance_50hz": 0.039,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 787,
+          "trefoil_bonded": 831
+        },
+        "in_ground": {
+          "trefoil_solid": 782,
+          "trefoil_bonded": 837,
+          "flat_solid": 558,
+          "flat_bonded": 627
+        },
+        "in_duct": {
+          "trefoil_solid": 565,
+          "trefoil_bonded": 674,
+          "flat_solid": 520,
+          "flat_bonded": 466,
+          "flat_spaced_solid": 568,
+          "flat_spaced_bonded": 580
+        },
+        "fault_current_1s_kA": {
+          "conductor": 71.5,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 630,
+      "product_code": "XJHP32AA001",
+      "overall_diameter_mm": 48.7,
+      "max_dc_resistance_20C": 0.0283,
+      "ac_resistance_trefoil_touching": 0.0412,
+      "ac_resistance_flat_touching": 0.0389,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.0953,
+      "inductive_reactance_flat_touching": 0.111,
+      "inductive_reactance_flat_spaced": 0.156,
+      "insulation_resistance_20C_Mohm_km": 3500,
+      "capacitance_uF_per_km": 0.694,
+      "charging_current_per_phase": 1.38,
+      "dielectric_loss_per_phase": 35.2,
+      "max_dielectric_stress_kV_per_mm": 2.02,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.294,
+      "zero_sequence_reactance_50hz": 0.0373,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 877,
+          "trefoil_bonded": 911
+        },
+        "in_ground": {
+          "trefoil_solid": 886,
+          "trefoil_bonded": 948,
+          "flat_solid": 624,
+          "flat_bonded": 683
+        },
+        "in_duct": {
+          "trefoil_solid": 607,
+          "trefoil_bonded": 746,
+          "flat_solid": 560,
+          "flat_bonded": 496,
+          "flat_spaced_solid": 620,
+          "flat_spaced_bonded": 642
+        },
+        "fault_current_1s_kA": {
+          "conductor": 90.0,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 800,
+      "product_code": "XJHP33AA001",
+      "overall_diameter_mm": 55.0,
+      "max_dc_resistance_20C": 0.0221,
+      "ac_resistance_trefoil_touching": 0.0347,
+      "ac_resistance_flat_touching": 0.0318,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.0906,
+      "inductive_reactance_flat_touching": 0.106,
+      "inductive_reactance_flat_spaced": 0.151,
+      "insulation_resistance_20C_Mohm_km": 3000,
+      "capacitance_uF_per_km": 0.816,
+      "charging_current_per_phase": 1.63,
+      "dielectric_loss_per_phase": 41.3,
+      "max_dielectric_stress_kV_per_mm": 1.99,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.288,
+      "zero_sequence_reactance_50hz": 0.0337,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 986,
+          "trefoil_bonded": 1014
+        },
+        "in_ground": {
+          "trefoil_solid": 1008,
+          "trefoil_bonded": 1082,
+          "flat_solid": 727,
+          "flat_bonded": 740
+        },
+        "in_duct": {
+          "trefoil_solid": 651,
+          "trefoil_bonded": 822,
+          "flat_solid": 616,
+          "flat_bonded": 537,
+          "flat_spaced_solid": 693,
+          "flat_spaced_bonded": 734
+        },
+        "fault_current_1s_kA": {
+          "conductor": 114,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 35,
+      "product_code": "XJHA18AA001",
+      "overall_diameter_mm": 22.3,
+      "max_dc_resistance_20C": 0.868,
+      "ac_resistance_trefoil_touching": 1.11,
+      "ac_resistance_flat_touching": 1.11,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.144,
+      "inductive_reactance_flat_touching": 0.159,
+      "inductive_reactance_flat_spaced": 0.205,
+      "insulation_resistance_20C_Mohm_km": 11000,
+      "capacitance_uF_per_km": 0.22,
+      "charging_current_per_phase": 0.439,
+      "dielectric_loss_per_phase": 11.1,
+      "max_dielectric_stress_kV_per_mm": 2.54,
+      "screen_dc_resistance_20C": 0.796,
+      "zero_sequence_resistance_20C": 1.66,
+      "zero_sequence_reactance_50hz": 0.0779,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 140,
+          "trefoil_bonded": 163
+        },
+        "in_ground": {
+          "trefoil_solid": 129,
+          "trefoil_bonded": 136,
+          "flat_solid": 96,
+          "flat_bonded": 138
+        },
+        "in_duct": {
+          "trefoil_solid": 139,
+          "trefoil_bonded": 134,
+          "flat_solid": 121,
+          "flat_bonded": 122,
+          "flat_spaced_solid": 119,
+          "flat_spaced_bonded": 108
+        },
+        "fault_current_1s_kA": {
+          "conductor": 3.31,
+          "screen": 3.37
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 50,
+      "product_code": "XJHA19AA001",
+      "overall_diameter_mm": 24.4,
+      "max_dc_resistance_20C": 0.641,
+      "ac_resistance_trefoil_touching": 0.821,
+      "ac_resistance_flat_touching": 0.821,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.14,
+      "inductive_reactance_flat_touching": 0.155,
+      "inductive_reactance_flat_spaced": 0.201,
+      "insulation_resistance_20C_Mohm_km": 9900,
+      "capacitance_uF_per_km": 0.243,
+      "charging_current_per_phase": 0.486,
+      "dielectric_loss_per_phase": 12.3,
+      "max_dielectric_stress_kV_per_mm": 2.46,
+      "screen_dc_resistance_20C": 0.548,
+      "zero_sequence_resistance_20C": 1.19,
+      "zero_sequence_reactance_50hz": 0.074,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 169,
+          "trefoil_bonded": 198
+        },
+        "in_ground": {
+          "trefoil_solid": 156,
+          "trefoil_bonded": 166,
+          "flat_solid": 117,
+          "flat_bonded": 163
+        },
+        "in_duct": {
+          "trefoil_solid": 164,
+          "trefoil_bonded": 159,
+          "flat_solid": 143,
+          "flat_bonded": 144,
+          "flat_spaced_solid": 141,
+          "flat_spaced_bonded": 130
+        },
+        "fault_current_1s_kA": {
+          "conductor": 4.73,
+          "screen": 4.88
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 70,
+      "product_code": "XJHA20AA001",
+      "overall_diameter_mm": 26.0,
+      "max_dc_resistance_20C": 0.443,
+      "ac_resistance_trefoil_touching": 0.568,
+      "ac_resistance_flat_touching": 0.568,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.129,
+      "inductive_reactance_flat_touching": 0.145,
+      "inductive_reactance_flat_spaced": 0.19,
+      "insulation_resistance_20C_Mohm_km": 8700,
+      "capacitance_uF_per_km": 0.276,
+      "charging_current_per_phase": 0.551,
+      "dielectric_loss_per_phase": 14.0,
+      "max_dielectric_stress_kV_per_mm": 2.37,
+      "screen_dc_resistance_20C": 0.395,
+      "zero_sequence_resistance_20C": 0.838,
+      "zero_sequence_reactance_50hz": 0.065,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 210,
+          "trefoil_bonded": 244
+        },
+        "in_ground": {
+          "trefoil_solid": 194,
+          "trefoil_bonded": 206,
+          "flat_solid": 143,
+          "flat_bonded": 198
+        },
+        "in_duct": {
+          "trefoil_solid": 199,
+          "trefoil_bonded": 194,
+          "flat_solid": 173,
+          "flat_bonded": 172,
+          "flat_spaced_solid": 171,
+          "flat_spaced_bonded": 159
+        },
+        "fault_current_1s_kA": {
+          "conductor": 6.62,
+          "screen": 6.79
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 95,
+      "product_code": "XJHA22AA001",
+      "overall_diameter_mm": 27.7,
+      "max_dc_resistance_20C": 0.32,
+      "ac_resistance_trefoil_touching": 0.41,
+      "ac_resistance_flat_touching": 0.41,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.123,
+      "inductive_reactance_flat_touching": 0.138,
+      "inductive_reactance_flat_spaced": 0.184,
+      "insulation_resistance_20C_Mohm_km": 7800,
+      "capacitance_uF_per_km": 0.311,
+      "charging_current_per_phase": 0.62,
+      "dielectric_loss_per_phase": 15.8,
+      "max_dielectric_stress_kV_per_mm": 2.3,
+      "screen_dc_resistance_20C": 0.294,
+      "zero_sequence_resistance_20C": 0.614,
+      "zero_sequence_reactance_50hz": 0.0597,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 254,
+          "trefoil_bonded": 293
+        },
+        "in_ground": {
+          "trefoil_solid": 235,
+          "trefoil_bonded": 250,
+          "flat_solid": 171,
+          "flat_bonded": 234
+        },
+        "in_duct": {
+          "trefoil_solid": 233,
+          "trefoil_bonded": 231,
+          "flat_solid": 203,
+          "flat_bonded": 200,
+          "flat_spaced_solid": 202,
+          "flat_spaced_bonded": 189
+        },
+        "fault_current_1s_kA": {
+          "conductor": 8.99,
+          "screen": 9.13
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 120,
+      "product_code": "XJHA23AA001",
+      "overall_diameter_mm": 29.1,
+      "max_dc_resistance_20C": 0.253,
+      "ac_resistance_trefoil_touching": 0.325,
+      "ac_resistance_flat_touching": 0.325,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.118,
+      "inductive_reactance_flat_touching": 0.134,
+      "inductive_reactance_flat_spaced": 0.179,
+      "insulation_resistance_20C_Mohm_km": 7100,
+      "capacitance_uF_per_km": 0.339,
+      "charging_current_per_phase": 0.677,
+      "dielectric_loss_per_phase": 17.2,
+      "max_dielectric_stress_kV_per_mm": 2.25,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.517,
+      "zero_sequence_reactance_50hz": 0.0563,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 291,
+          "trefoil_bonded": 334
+        },
+        "in_ground": {
+          "trefoil_solid": 271,
+          "trefoil_bonded": 288,
+          "flat_solid": 200,
+          "flat_bonded": 264
+        },
+        "in_duct": {
+          "trefoil_solid": 261,
+          "trefoil_bonded": 262,
+          "flat_solid": 227,
+          "flat_bonded": 223,
+          "flat_spaced_solid": 228,
+          "flat_spaced_bonded": 218
+        },
+        "fault_current_1s_kA": {
+          "conductor": 11.4,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 150,
+      "product_code": "XJHA24AA001",
+      "overall_diameter_mm": 30.7,
+      "max_dc_resistance_20C": 0.206,
+      "ac_resistance_trefoil_touching": 0.265,
+      "ac_resistance_flat_touching": 0.264,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.115,
+      "inductive_reactance_flat_touching": 0.13,
+      "inductive_reactance_flat_spaced": 0.176,
+      "insulation_resistance_20C_Mohm_km": 6600,
+      "capacitance_uF_per_km": 0.368,
+      "charging_current_per_phase": 0.734,
+      "dielectric_loss_per_phase": 18.6,
+      "max_dielectric_stress_kV_per_mm": 2.22,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.469,
+      "zero_sequence_reactance_50hz": 0.0533,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 328,
+          "trefoil_bonded": 375
+        },
+        "in_ground": {
+          "trefoil_solid": 306,
+          "trefoil_bonded": 326,
+          "flat_solid": 225,
+          "flat_bonded": 293
+        },
+        "in_duct": {
+          "trefoil_solid": 288,
+          "trefoil_bonded": 292,
+          "flat_solid": 254,
+          "flat_bonded": 248,
+          "flat_spaced_solid": 256,
+          "flat_spaced_bonded": 244
+        },
+        "fault_current_1s_kA": {
+          "conductor": 14.2,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 185,
+      "product_code": "XJHA25AA001",
+      "overall_diameter_mm": 32.2,
+      "max_dc_resistance_20C": 0.164,
+      "ac_resistance_trefoil_touching": 0.211,
+      "ac_resistance_flat_touching": 0.211,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.112,
+      "inductive_reactance_flat_touching": 0.127,
+      "inductive_reactance_flat_spaced": 0.172,
+      "insulation_resistance_20C_Mohm_km": 6100,
+      "capacitance_uF_per_km": 0.398,
+      "charging_current_per_phase": 0.794,
+      "dielectric_loss_per_phase": 20.2,
+      "max_dielectric_stress_kV_per_mm": 2.18,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.428,
+      "zero_sequence_reactance_50hz": 0.0506,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 374,
+          "trefoil_bonded": 425
+        },
+        "in_ground": {
+          "trefoil_solid": 350,
+          "trefoil_bonded": 373,
+          "flat_solid": 255,
+          "flat_bonded": 329
+        },
+        "in_duct": {
+          "trefoil_solid": 321,
+          "trefoil_bonded": 330,
+          "flat_solid": 283,
+          "flat_bonded": 274,
+          "flat_spaced_solid": 287,
+          "flat_spaced_bonded": 275
+        },
+        "fault_current_1s_kA": {
+          "conductor": 17.5,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 240,
+      "product_code": "XJHA26AA001",
+      "overall_diameter_mm": 34.7,
+      "max_dc_resistance_20C": 0.125,
+      "ac_resistance_trefoil_touching": 0.161,
+      "ac_resistance_flat_touching": 0.161,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.107,
+      "inductive_reactance_flat_touching": 0.123,
+      "inductive_reactance_flat_spaced": 0.168,
+      "insulation_resistance_20C_Mohm_km": 5400,
+      "capacitance_uF_per_km": 0.445,
+      "charging_current_per_phase": 0.887,
+      "dielectric_loss_per_phase": 22.5,
+      "max_dielectric_stress_kV_per_mm": 2.14,
+      "screen_dc_resistance_20C": 0.264,
+      "zero_sequence_resistance_20C": 0.389,
+      "zero_sequence_reactance_50hz": 0.0472,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 438,
+          "trefoil_bonded": 492
+        },
+        "in_ground": {
+          "trefoil_solid": 413,
+          "trefoil_bonded": 441,
+          "flat_solid": 296,
+          "flat_bonded": 376
+        },
+        "in_duct": {
+          "trefoil_solid": 363,
+          "trefoil_bonded": 380,
+          "flat_solid": 323,
+          "flat_bonded": 308,
+          "flat_spaced_solid": 330,
+          "flat_spaced_bonded": 318
+        },
+        "fault_current_1s_kA": {
+          "conductor": 22.7,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 300,
+      "product_code": "XJHA27AA001",
+      "overall_diameter_mm": 37.3,
+      "max_dc_resistance_20C": 0.1,
+      "ac_resistance_trefoil_touching": 0.13,
+      "ac_resistance_flat_touching": 0.129,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.105,
+      "inductive_reactance_flat_touching": 0.12,
+      "inductive_reactance_flat_spaced": 0.166,
+      "insulation_resistance_20C_Mohm_km": 4900,
+      "capacitance_uF_per_km": 0.491,
+      "charging_current_per_phase": 0.98,
+      "dielectric_loss_per_phase": 24.9,
+      "max_dielectric_stress_kV_per_mm": 2.11,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.363,
+      "zero_sequence_reactance_50hz": 0.0451,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 497,
+          "trefoil_bonded": 553
+        },
+        "in_ground": {
+          "trefoil_solid": 472,
+          "trefoil_bonded": 504,
+          "flat_solid": 347,
+          "flat_bonded": 419
+        },
+        "in_duct": {
+          "trefoil_solid": 400,
+          "trefoil_bonded": 427,
+          "flat_solid": 358,
+          "flat_bonded": 338,
+          "flat_spaced_solid": 369,
+          "flat_spaced_bonded": 366
+        },
+        "fault_current_1s_kA": {
+          "conductor": 28.4,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 400,
+      "product_code": "XJHA28AA001",
+      "overall_diameter_mm": 40.5,
+      "max_dc_resistance_20C": 0.0778,
+      "ac_resistance_trefoil_touching": 0.102,
+      "ac_resistance_flat_touching": 0.101,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.101,
+      "inductive_reactance_flat_touching": 0.116,
+      "inductive_reactance_flat_spaced": 0.162,
+      "insulation_resistance_20C_Mohm_km": 4400,
+      "capacitance_uF_per_km": 0.548,
+      "charging_current_per_phase": 1.09,
+      "dielectric_loss_per_phase": 27.8,
+      "max_dielectric_stress_kV_per_mm": 2.08,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.342,
+      "zero_sequence_reactance_50hz": 0.0418,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 573,
+          "trefoil_bonded": 630
+        },
+        "in_ground": {
+          "trefoil_solid": 548,
+          "trefoil_bonded": 586,
+          "flat_solid": 398,
+          "flat_bonded": 471
+        },
+        "in_duct": {
+          "trefoil_solid": 444,
+          "trefoil_bonded": 485,
+          "flat_solid": 402,
+          "flat_bonded": 376,
+          "flat_spaced_solid": 419,
+          "flat_spaced_bonded": 417
+        },
+        "fault_current_1s_kA": {
+          "conductor": 37.8,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 500,
+      "product_code": "XJHA30AA001",
+      "overall_diameter_mm": 44.3,
+      "max_dc_resistance_20C": 0.0605,
+      "ac_resistance_trefoil_touching": 0.0803,
+      "ac_resistance_flat_touching": 0.079,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.097,
+      "inductive_reactance_flat_touching": 0.112,
+      "inductive_reactance_flat_spaced": 0.158,
+      "insulation_resistance_20C_Mohm_km": 3900,
+      "capacitance_uF_per_km": 0.62,
+      "charging_current_per_phase": 1.24,
+      "dielectric_loss_per_phase": 31.4,
+      "max_dielectric_stress_kV_per_mm": 2.05,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.325,
+      "zero_sequence_reactance_50hz": 0.039,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 660,
+          "trefoil_bonded": 715
+        },
+        "in_ground": {
+          "trefoil_solid": 638,
+          "trefoil_bonded": 682,
+          "flat_solid": 456,
+          "flat_bonded": 528
+        },
+        "in_duct": {
+          "trefoil_solid": 491,
+          "trefoil_bonded": 550,
+          "flat_solid": 449,
+          "flat_bonded": 414,
+          "flat_spaced_solid": 474,
+          "flat_spaced_bonded": 473
+        },
+        "fault_current_1s_kA": {
+          "conductor": 47.3,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 630,
+      "product_code": "XJHA32AA001",
+      "overall_diameter_mm": 48.4,
+      "max_dc_resistance_20C": 0.0469,
+      "ac_resistance_trefoil_touching": 0.0636,
+      "ac_resistance_flat_touching": 0.062,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.095,
+      "inductive_reactance_flat_touching": 0.11,
+      "inductive_reactance_flat_spaced": 0.156,
+      "insulation_resistance_20C_Mohm_km": 3500,
+      "capacitance_uF_per_km": 0.695,
+      "charging_current_per_phase": 1.39,
+      "dielectric_loss_per_phase": 35.2,
+      "max_dielectric_stress_kV_per_mm": 2.02,
+      "screen_dc_resistance_20C": 0.264,
+      "zero_sequence_resistance_20C": 0.312,
+      "zero_sequence_reactance_50hz": 0.0374,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 751,
+          "trefoil_bonded": 801
+        },
+        "in_ground": {
+          "trefoil_solid": 734,
+          "trefoil_bonded": 786,
+          "flat_solid": 518,
+          "flat_bonded": 586
+        },
+        "in_duct": {
+          "trefoil_solid": 537,
+          "trefoil_bonded": 620,
+          "flat_solid": 494,
+          "flat_bonded": 450,
+          "flat_spaced_solid": 530,
+          "flat_spaced_bonded": 533
+        },
+        "fault_current_1s_kA": {
+          "conductor": 59.6,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 800,
+      "product_code": "XJHA33AA001",
+      "overall_diameter_mm": 53.0,
+      "max_dc_resistance_20C": 0.0367,
+      "ac_resistance_trefoil_touching": 0.0516,
+      "ac_resistance_flat_touching": 0.0494,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.092,
+      "inductive_reactance_flat_touching": 0.107,
+      "inductive_reactance_flat_spaced": 0.153,
+      "insulation_resistance_20C_Mohm_km": 3100,
+      "capacitance_uF_per_km": 0.782,
+      "charging_current_per_phase": 1.56,
+      "dielectric_loss_per_phase": 39.6,
+      "max_dielectric_stress_kV_per_mm": 2.0,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.302,
+      "zero_sequence_reactance_50hz": 0.0351,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 848,
+          "trefoil_bonded": 893
+        },
+        "in_ground": {
+          "trefoil_solid": 840,
+          "trefoil_bonded": 900,
+          "flat_solid": 610,
+          "flat_bonded": 645
+        },
+        "in_duct": {
+          "trefoil_solid": 583,
+          "trefoil_bonded": 692,
+          "flat_solid": 544,
+          "flat_bonded": 488,
+          "flat_spaced_solid": 591,
+          "flat_spaced_bonded": 618
+        },
+        "fault_current_1s_kA": {
+          "conductor": 75.7,
+          "screen": 10.2
+        }
+      }
+    }
+  ]
+}

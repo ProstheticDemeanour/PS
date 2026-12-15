@@ -1,0 +1,855 @@
+{
+  "meta": {
+    "manufacturer": "Nexans Olex",
+    "catalogue": "OLC12641",
+    "standard": "AS/NZS 1429.1",
+    "construction": "Three Core Triplex Ind. Screened, Water Blocking Taped/HDPE Sheathed",
+    "voltage_rating": "6.35/11kV",
+    "insulation": "XLPE",
+    "temperature_rating_C": 90,
+    "fault_level": "up to 10kA",
+    "notes": "Current ratings per IEC 60287. Standard conditions: 90\u00b0C conductor, 40\u00b0C air, 25\u00b0C soil, rho=1.2 K.m/W, 0.8m burial. Screens solidly bonded both ends."
+  },
+  "cables": [
+    {
+      "conductor_material": "copper",
+      "size_mm2": 16,
+      "product_code": "XJZP15TH003",
+      "overall_diameter_mm": 44.5,
+      "max_dc_resistance_20C": 1.15,
+      "ac_resistance_trefoil_touching": 1.47,
+      "ac_resistance_flat_touching": 1.47,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.155,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 14000,
+      "capacitance_uF_per_km": 0.177,
+      "charging_current_per_phase": 0.354,
+      "dielectric_loss_per_phase": 8.98,
+      "max_dielectric_stress_kV_per_mm": 2.77,
+      "screen_dc_resistance_20C": 1.14,
+      "zero_sequence_resistance_20C": 2.29,
+      "zero_sequence_reactance_50hz": 0.0922,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 106,
+          "trefoil_bonded": 112
+        },
+        "in_ground": {
+          "trefoil_solid": 81,
+          "trefoil_bonded": 113
+        },
+        "fault_current_1s_kA": {
+          "conductor": 2.29,
+          "screen": 2.36
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 25,
+      "product_code": "XJZP17TH003",
+      "overall_diameter_mm": 46.6,
+      "max_dc_resistance_20C": 0.727,
+      "ac_resistance_trefoil_touching": 0.927,
+      "ac_resistance_flat_touching": 0.927,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.145,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 12000,
+      "capacitance_uF_per_km": 0.198,
+      "charging_current_per_phase": 0.394,
+      "dielectric_loss_per_phase": 10.0,
+      "max_dielectric_stress_kV_per_mm": 2.65,
+      "screen_dc_resistance_20C": 0.74,
+      "zero_sequence_resistance_20C": 1.47,
+      "zero_sequence_reactance_50hz": 0.0845,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 137,
+          "trefoil_bonded": 145
+        },
+        "in_ground": {
+          "trefoil_solid": 104,
+          "trefoil_bonded": 145
+        },
+        "fault_current_1s_kA": {
+          "conductor": 3.57,
+          "screen": 3.62
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 35,
+      "product_code": "XJZP18TH003",
+      "overall_diameter_mm": 50.9,
+      "max_dc_resistance_20C": 0.524,
+      "ac_resistance_trefoil_touching": 0.668,
+      "ac_resistance_flat_touching": 0.668,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.14,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 11000,
+      "capacitance_uF_per_km": 0.219,
+      "charging_current_per_phase": 0.436,
+      "dielectric_loss_per_phase": 11.1,
+      "max_dielectric_stress_kV_per_mm": 2.55,
+      "screen_dc_resistance_20C": 0.527,
+      "zero_sequence_resistance_20C": 1.05,
+      "zero_sequence_reactance_50hz": 0.08,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 168,
+          "trefoil_bonded": 178
+        },
+        "in_ground": {
+          "trefoil_solid": 125,
+          "trefoil_bonded": 173
+        },
+        "fault_current_1s_kA": {
+          "conductor": 5.0,
+          "screen": 5.09
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 50,
+      "product_code": "XJZP19TH003",
+      "overall_diameter_mm": 53.4,
+      "max_dc_resistance_20C": 0.387,
+      "ac_resistance_trefoil_touching": 0.494,
+      "ac_resistance_flat_touching": 0.494,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.134,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 10000,
+      "capacitance_uF_per_km": 0.242,
+      "charging_current_per_phase": 0.484,
+      "dielectric_loss_per_phase": 12.3,
+      "max_dielectric_stress_kV_per_mm": 2.46,
+      "screen_dc_resistance_20C": 0.371,
+      "zero_sequence_resistance_20C": 0.758,
+      "zero_sequence_reactance_50hz": 0.0742,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 201,
+          "trefoil_bonded": 213
+        },
+        "in_ground": {
+          "trefoil_solid": 150,
+          "trefoil_bonded": 204
+        },
+        "fault_current_1s_kA": {
+          "conductor": 7.15,
+          "screen": 7.22
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 70,
+      "product_code": "XJZP20TH003",
+      "overall_diameter_mm": 58.4,
+      "max_dc_resistance_20C": 0.268,
+      "ac_resistance_trefoil_touching": 0.342,
+      "ac_resistance_flat_touching": 0.342,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.128,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 8800,
+      "capacitance_uF_per_km": 0.275,
+      "charging_current_per_phase": 0.549,
+      "dielectric_loss_per_phase": 13.9,
+      "max_dielectric_stress_kV_per_mm": 2.37,
+      "screen_dc_resistance_20C": 0.266,
+      "zero_sequence_resistance_20C": 0.534,
+      "zero_sequence_reactance_50hz": 0.0689,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 251,
+          "trefoil_bonded": 266
+        },
+        "in_ground": {
+          "trefoil_solid": 184,
+          "trefoil_bonded": 249
+        },
+        "fault_current_1s_kA": {
+          "conductor": 10.0,
+          "screen": 10.1
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 95,
+      "product_code": "XJZP22TH003",
+      "overall_diameter_mm": 60.9,
+      "max_dc_resistance_20C": 0.193,
+      "ac_resistance_trefoil_touching": 0.247,
+      "ac_resistance_flat_touching": 0.247,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.117,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 7700,
+      "capacitance_uF_per_km": 0.314,
+      "charging_current_per_phase": 0.626,
+      "dielectric_loss_per_phase": 15.9,
+      "max_dielectric_stress_kV_per_mm": 2.3,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.457,
+      "zero_sequence_reactance_50hz": 0.0594,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 302,
+          "trefoil_bonded": 321
+        },
+        "in_ground": {
+          "trefoil_solid": 226,
+          "trefoil_bonded": 296
+        },
+        "fault_current_1s_kA": {
+          "conductor": 13.6,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 120,
+      "product_code": "XJZP23TH003",
+      "overall_diameter_mm": 64.3,
+      "max_dc_resistance_20C": 0.153,
+      "ac_resistance_trefoil_touching": 0.196,
+      "ac_resistance_flat_touching": 0.196,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.112,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 7000,
+      "capacitance_uF_per_km": 0.346,
+      "charging_current_per_phase": 0.689,
+      "dielectric_loss_per_phase": 17.5,
+      "max_dielectric_stress_kV_per_mm": 2.25,
+      "screen_dc_resistance_20C": 0.264,
+      "zero_sequence_resistance_20C": 0.417,
+      "zero_sequence_reactance_50hz": 0.0556,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 348,
+          "trefoil_bonded": 370
+        },
+        "in_ground": {
+          "trefoil_solid": 257,
+          "trefoil_bonded": 335
+        },
+        "fault_current_1s_kA": {
+          "conductor": 17.1,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 150,
+      "product_code": "XJZP24TH003",
+      "overall_diameter_mm": 67.8,
+      "max_dc_resistance_20C": 0.124,
+      "ac_resistance_trefoil_touching": 0.16,
+      "ac_resistance_flat_touching": 0.16,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.109,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 6400,
+      "capacitance_uF_per_km": 0.374,
+      "charging_current_per_phase": 0.747,
+      "dielectric_loss_per_phase": 19.0,
+      "max_dielectric_stress_kV_per_mm": 2.21,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.388,
+      "zero_sequence_reactance_50hz": 0.0527,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 393,
+          "trefoil_bonded": 419
+        },
+        "in_ground": {
+          "trefoil_solid": 288,
+          "trefoil_bonded": 373
+        },
+        "fault_current_1s_kA": {
+          "conductor": 21.4,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 185,
+      "product_code": "XJZP25TH003",
+      "overall_diameter_mm": 71.3,
+      "max_dc_resistance_20C": 0.0991,
+      "ac_resistance_trefoil_touching": 0.128,
+      "ac_resistance_flat_touching": 0.128,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.105,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 5900,
+      "capacitance_uF_per_km": 0.407,
+      "charging_current_per_phase": 0.811,
+      "dielectric_loss_per_phase": 20.6,
+      "max_dielectric_stress_kV_per_mm": 2.17,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.363,
+      "zero_sequence_reactance_50hz": 0.0499,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 448,
+          "trefoil_bonded": 478
+        },
+        "in_ground": {
+          "trefoil_solid": 325,
+          "trefoil_bonded": 419
+        },
+        "fault_current_1s_kA": {
+          "conductor": 26.4,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 240,
+      "product_code": "XJZP26TH003",
+      "overall_diameter_mm": 77.0,
+      "max_dc_resistance_20C": 0.0754,
+      "ac_resistance_trefoil_touching": 0.098,
+      "ac_resistance_flat_touching": 0.098,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.101,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 5300,
+      "capacitance_uF_per_km": 0.456,
+      "charging_current_per_phase": 0.909,
+      "dielectric_loss_per_phase": 23.1,
+      "max_dielectric_stress_kV_per_mm": 2.13,
+      "screen_dc_resistance_20C": 0.262,
+      "zero_sequence_resistance_20C": 0.339,
+      "zero_sequence_reactance_50hz": 0.0465,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 525,
+          "trefoil_bonded": 561
+        },
+        "in_ground": {
+          "trefoil_solid": 376,
+          "trefoil_bonded": 481
+        },
+        "fault_current_1s_kA": {
+          "conductor": 34.3,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 300,
+      "product_code": "XJZP27TH003",
+      "overall_diameter_mm": 82.5,
+      "max_dc_resistance_20C": 0.0601,
+      "ac_resistance_trefoil_touching": 0.0791,
+      "ac_resistance_flat_touching": 0.0791,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.0988,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 4800,
+      "capacitance_uF_per_km": 0.503,
+      "charging_current_per_phase": 1.0,
+      "dielectric_loss_per_phase": 25.5,
+      "max_dielectric_stress_kV_per_mm": 2.1,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.324,
+      "zero_sequence_reactance_50hz": 0.0444,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 598,
+          "trefoil_bonded": 638
+        },
+        "in_ground": {
+          "trefoil_solid": 438,
+          "trefoil_bonded": 537
+        },
+        "fault_current_1s_kA": {
+          "conductor": 42.9,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 400,
+      "product_code": "XJZP28TH003",
+      "overall_diameter_mm": 89.7,
+      "max_dc_resistance_20C": 0.047,
+      "ac_resistance_trefoil_touching": 0.0631,
+      "ac_resistance_flat_touching": 0.0631,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.0951,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 4300,
+      "capacitance_uF_per_km": 0.561,
+      "charging_current_per_phase": 1.12,
+      "dielectric_loss_per_phase": 28.5,
+      "max_dielectric_stress_kV_per_mm": 2.07,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.312,
+      "zero_sequence_reactance_50hz": 0.0412,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 687,
+          "trefoil_bonded": 734
+        },
+        "in_ground": {
+          "trefoil_solid": 497,
+          "trefoil_bonded": 603
+        },
+        "fault_current_1s_kA": {
+          "conductor": 57.2,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "copper",
+      "size_mm2": 500,
+      "product_code": "XJZP30TH003",
+      "overall_diameter_mm": 96.4,
+      "max_dc_resistance_20C": 0.0373,
+      "ac_resistance_trefoil_touching": 0.0516,
+      "ac_resistance_flat_touching": 0.0516,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.0923,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 3900,
+      "capacitance_uF_per_km": 0.62,
+      "charging_current_per_phase": 1.24,
+      "dielectric_loss_per_phase": 31.4,
+      "max_dielectric_stress_kV_per_mm": 2.05,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.303,
+      "zero_sequence_reactance_50hz": 0.039,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 776,
+          "trefoil_bonded": 830
+        },
+        "in_ground": {
+          "trefoil_solid": 554,
+          "trefoil_bonded": 668
+        },
+        "fault_current_1s_kA": {
+          "conductor": 71.5,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 35,
+      "product_code": "XJZA18TH003",
+      "overall_diameter_mm": 48.9,
+      "max_dc_resistance_20C": 0.868,
+      "ac_resistance_trefoil_touching": 1.11,
+      "ac_resistance_flat_touching": 1.11,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.138,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 11000,
+      "capacitance_uF_per_km": 0.22,
+      "charging_current_per_phase": 0.439,
+      "dielectric_loss_per_phase": 11.1,
+      "max_dielectric_stress_kV_per_mm": 2.54,
+      "screen_dc_resistance_20C": 0.796,
+      "zero_sequence_resistance_20C": 1.66,
+      "zero_sequence_reactance_50hz": 0.0779,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 129,
+          "trefoil_bonded": 137
+        },
+        "in_ground": {
+          "trefoil_solid": 96,
+          "trefoil_bonded": 134
+        },
+        "fault_current_1s_kA": {
+          "conductor": 3.31,
+          "screen": 3.37
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 50,
+      "product_code": "XJZA19TH003",
+      "overall_diameter_mm": 53.5,
+      "max_dc_resistance_20C": 0.641,
+      "ac_resistance_trefoil_touching": 0.821,
+      "ac_resistance_flat_touching": 0.821,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.134,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 9900,
+      "capacitance_uF_per_km": 0.243,
+      "charging_current_per_phase": 0.486,
+      "dielectric_loss_per_phase": 12.3,
+      "max_dielectric_stress_kV_per_mm": 2.46,
+      "screen_dc_resistance_20C": 0.548,
+      "zero_sequence_resistance_20C": 1.19,
+      "zero_sequence_reactance_50hz": 0.074,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 157,
+          "trefoil_bonded": 166
+        },
+        "in_ground": {
+          "trefoil_solid": 117,
+          "trefoil_bonded": 159
+        },
+        "fault_current_1s_kA": {
+          "conductor": 4.73,
+          "screen": 4.88
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 70,
+      "product_code": "XJZA20TH003",
+      "overall_diameter_mm": 57.0,
+      "max_dc_resistance_20C": 0.443,
+      "ac_resistance_trefoil_touching": 0.568,
+      "ac_resistance_flat_touching": 0.568,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.124,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 8700,
+      "capacitance_uF_per_km": 0.276,
+      "charging_current_per_phase": 0.551,
+      "dielectric_loss_per_phase": 14.0,
+      "max_dielectric_stress_kV_per_mm": 2.37,
+      "screen_dc_resistance_20C": 0.395,
+      "zero_sequence_resistance_20C": 0.839,
+      "zero_sequence_reactance_50hz": 0.065,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 194,
+          "trefoil_bonded": 206
+        },
+        "in_ground": {
+          "trefoil_solid": 143,
+          "trefoil_bonded": 194
+        },
+        "fault_current_1s_kA": {
+          "conductor": 6.62,
+          "screen": 6.79
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 95,
+      "product_code": "XJZA22TH003",
+      "overall_diameter_mm": 60.7,
+      "max_dc_resistance_20C": 0.32,
+      "ac_resistance_trefoil_touching": 0.41,
+      "ac_resistance_flat_touching": 0.41,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.118,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 7800,
+      "capacitance_uF_per_km": 0.311,
+      "charging_current_per_phase": 0.62,
+      "dielectric_loss_per_phase": 15.8,
+      "max_dielectric_stress_kV_per_mm": 2.3,
+      "screen_dc_resistance_20C": 0.294,
+      "zero_sequence_resistance_20C": 0.614,
+      "zero_sequence_reactance_50hz": 0.0597,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 236,
+          "trefoil_bonded": 251
+        },
+        "in_ground": {
+          "trefoil_solid": 176,
+          "trefoil_bonded": 231
+        },
+        "fault_current_1s_kA": {
+          "conductor": 8.99,
+          "screen": 9.13
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 120,
+      "product_code": "XJZA23TH003",
+      "overall_diameter_mm": 63.7,
+      "max_dc_resistance_20C": 0.253,
+      "ac_resistance_trefoil_touching": 0.325,
+      "ac_resistance_flat_touching": 0.325,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.114,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 7100,
+      "capacitance_uF_per_km": 0.339,
+      "charging_current_per_phase": 0.677,
+      "dielectric_loss_per_phase": 17.2,
+      "max_dielectric_stress_kV_per_mm": 2.25,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.517,
+      "zero_sequence_reactance_50hz": 0.0563,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 271,
+          "trefoil_bonded": 288
+        },
+        "in_ground": {
+          "trefoil_solid": 201,
+          "trefoil_bonded": 262
+        },
+        "fault_current_1s_kA": {
+          "conductor": 11.4,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 150,
+      "product_code": "XJZA24TH003",
+      "overall_diameter_mm": 67.2,
+      "max_dc_resistance_20C": 0.206,
+      "ac_resistance_trefoil_touching": 0.265,
+      "ac_resistance_flat_touching": 0.265,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.11,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 6600,
+      "capacitance_uF_per_km": 0.368,
+      "charging_current_per_phase": 0.734,
+      "dielectric_loss_per_phase": 18.6,
+      "max_dielectric_stress_kV_per_mm": 2.22,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.469,
+      "zero_sequence_reactance_50hz": 0.0533,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 307,
+          "trefoil_bonded": 327
+        },
+        "in_ground": {
+          "trefoil_solid": 225,
+          "trefoil_bonded": 292
+        },
+        "fault_current_1s_kA": {
+          "conductor": 14.2,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 185,
+      "product_code": "XJZA25TH003",
+      "overall_diameter_mm": 70.4,
+      "max_dc_resistance_20C": 0.164,
+      "ac_resistance_trefoil_touching": 0.211,
+      "ac_resistance_flat_touching": 0.211,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.107,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 6100,
+      "capacitance_uF_per_km": 0.398,
+      "charging_current_per_phase": 0.794,
+      "dielectric_loss_per_phase": 20.2,
+      "max_dielectric_stress_kV_per_mm": 2.18,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.428,
+      "zero_sequence_reactance_50hz": 0.0506,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 350,
+          "trefoil_bonded": 373
+        },
+        "in_ground": {
+          "trefoil_solid": 255,
+          "trefoil_bonded": 329
+        },
+        "fault_current_1s_kA": {
+          "conductor": 17.5,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 240,
+      "product_code": "XJZA26TH003",
+      "overall_diameter_mm": 75.8,
+      "max_dc_resistance_20C": 0.125,
+      "ac_resistance_trefoil_touching": 0.161,
+      "ac_resistance_flat_touching": 0.161,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.103,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 5400,
+      "capacitance_uF_per_km": 0.445,
+      "charging_current_per_phase": 0.887,
+      "dielectric_loss_per_phase": 22.5,
+      "max_dielectric_stress_kV_per_mm": 2.14,
+      "screen_dc_resistance_20C": 0.264,
+      "zero_sequence_resistance_20C": 0.389,
+      "zero_sequence_reactance_50hz": 0.0472,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 413,
+          "trefoil_bonded": 440
+        },
+        "in_ground": {
+          "trefoil_solid": 296,
+          "trefoil_bonded": 380
+        },
+        "fault_current_1s_kA": {
+          "conductor": 22.7,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 300,
+      "product_code": "XJZA27TH003",
+      "overall_diameter_mm": 81.2,
+      "max_dc_resistance_20C": 0.1,
+      "ac_resistance_trefoil_touching": 0.13,
+      "ac_resistance_flat_touching": 0.13,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.1,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 4900,
+      "capacitance_uF_per_km": 0.491,
+      "charging_current_per_phase": 0.98,
+      "dielectric_loss_per_phase": 24.9,
+      "max_dielectric_stress_kV_per_mm": 2.11,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.363,
+      "zero_sequence_reactance_50hz": 0.0451,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 472,
+          "trefoil_bonded": 503
+        },
+        "in_ground": {
+          "trefoil_solid": 347,
+          "trefoil_bonded": 426
+        },
+        "fault_current_1s_kA": {
+          "conductor": 28.4,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 400,
+      "product_code": "XJZA28TH003",
+      "overall_diameter_mm": 88.3,
+      "max_dc_resistance_20C": 0.0778,
+      "ac_resistance_trefoil_touching": 0.102,
+      "ac_resistance_flat_touching": 0.102,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.0965,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 4400,
+      "capacitance_uF_per_km": 0.548,
+      "charging_current_per_phase": 1.09,
+      "dielectric_loss_per_phase": 27.8,
+      "max_dielectric_stress_kV_per_mm": 2.08,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.342,
+      "zero_sequence_reactance_50hz": 0.0418,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 548,
+          "trefoil_bonded": 586
+        },
+        "in_ground": {
+          "trefoil_solid": 398,
+          "trefoil_bonded": 484
+        },
+        "fault_current_1s_kA": {
+          "conductor": 37.8,
+          "screen": 10.2
+        }
+      }
+    },
+    {
+      "conductor_material": "aluminium",
+      "size_mm2": 500,
+      "product_code": "XJZA30TH003",
+      "overall_diameter_mm": 96.4,
+      "max_dc_resistance_20C": 0.0617,
+      "ac_resistance_trefoil_touching": 0.0817,
+      "ac_resistance_flat_touching": 0.0817,
+      "ac_resistance_flat_spaced": null,
+      "inductive_reactance_trefoil": 0.0929,
+      "inductive_reactance_flat_touching": null,
+      "inductive_reactance_flat_spaced": null,
+      "insulation_resistance_20C_Mohm_km": 3900,
+      "capacitance_uF_per_km": 0.62,
+      "charging_current_per_phase": 1.24,
+      "dielectric_loss_per_phase": 31.4,
+      "max_dielectric_stress_kV_per_mm": 2.05,
+      "screen_dc_resistance_20C": 0.263,
+      "zero_sequence_resistance_20C": 0.326,
+      "zero_sequence_reactance_50hz": 0.039,
+      "current_ratings": {
+        "in_air": {
+          "trefoil_solid": 632,
+          "trefoil_bonded": 676
+        },
+        "in_ground": {
+          "trefoil_solid": 452,
+          "trefoil_bonded": 545
+        },
+        "fault_current_1s_kA": {
+          "conductor": 47.3,
+          "screen": 10.2
+        }
+      }
+    }
+  ]
+}

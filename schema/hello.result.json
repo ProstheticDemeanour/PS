@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HelloResult",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocol",
+    "coreVersion",
+    "methods"
+  ],
+  "properties": {
+    "protocol": {
+      "type": "integer",
+      "description": "The UI must refuse anything other than 1"
+    },
+    "coreVersion": {
+      "type": "string"
+    },
+    "methods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

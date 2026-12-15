@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ConductorsListResult",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "conductors",
+    "warnings"
+  ],
+  "properties": {
+    "conductors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "type",
+          "codename",
+          "stranding",
+          "overallDiameterMm",
+          "areaMm2",
+          "massKgPerKm",
+          "acResistance50HzOhmPerKm",
+          "reactance50HzOhmPerKm"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer"
+          },
+          "type": {
+            "type": "string"
+          },
+          "codename": {
+            "type": "string"
+          },
+          "stranding": {
+            "type": "string"
+          },
+          "overallDiameterMm": {
+            "type": "number"
+          },
+          "areaMm2": {
+            "type": "number"
+          },
+          "massKgPerKm": {
+            "type": "number"
+          },
+          "acResistance50HzOhmPerKm": {
+            "type": "number"
+          },
+          "reactance50HzOhmPerKm": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

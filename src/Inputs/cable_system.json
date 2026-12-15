@@ -1,0 +1,17 @@
+{
+  "voltageKV": 33.0,
+  "powerMVA": 36.0,
+  "powerFactor": 0.95,
+  "lengthKm": 10.0,
+  "arrangement": "trefoil",
+  "sizeMm2": 240,
+  "cableId": -1,
+  "voltageRating": "19/33kV",
+  "conductorMaterial": "copper",
+  "construction": "single_core",
+  "armoured": false,
+  "maxVoltDropPct": 5.0,
+  "maxLossPct": 3.0,
+  "useMaxLength": false,
+  "tanDelta": 0
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LineListParams",
+  "type": "object",
+  "properties": {
+    "dataDir": {
+      "type": "string",
+      "description": "Data directory. Default: the core's --data-dir, else $POWERSYSTEMS_DATA, else ./data"
+    },
+    "linesDir": {
+      "type": "string",
+      "description": "Lines directory. Default: <dataDir>/lines"
+    }
+  },
+  "additionalProperties": false
+}
